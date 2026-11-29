@@ -161,7 +161,7 @@ export const services: Service[] = [
       { q: 'Will you also record the service?', a: 'Yes. A recording lets people who could not watch live view the service later, and it gives the family a keepsake.' },
       { q: 'Will the camera be distracting?', a: 'We set up early, keep equipment discreet, and stay out of the way of the family, the officiant, and the funeral home staff.' },
       { q: 'Do you work with funeral homes, churches and graveside services?', a: 'Yes. We can work with your funeral home or venue directly, and we can cover services in funeral homes, churches, and chapels, as well as graveside and celebration-of-life gatherings.' },
-      { q: 'How quickly can you arrange it?', a: 'We understand that services are often planned on short notice. Call 509.339.5227 and we will tell you honestly what we can do for your date.' },
+      { q: 'How quickly can you arrange it?', a: 'We understand that services are often planned on short notice. Call 509.321.4036 and we will tell you honestly what we can do for your date.' },
       { q: 'Where do you provide funeral live streaming?', a: "Spokane, WA and the surrounding area." },
     ],
     related: ['live-events', 'interview-testimonial-video', 'corporate-video-production'],
