@@ -192,10 +192,12 @@ textarea { min-height: 150px; resize: vertical; }
 
 /* bottom CTA + contact popup */
 .bottom-cta { background: var(--surface); border-top: 1px solid var(--line); text-align: center; }
-dialog#contact-modal { border: 0; border-radius: 16px; padding: 32px 30px 28px; width: min(680px, calc(100vw - 24px)); max-height: calc(100svh - 24px); overflow: auto; background: #fff; color: #111; box-shadow: 0 30px 80px #0006; }
+dialog#contact-modal { border: 0; border-radius: 16px; padding: 10px 30px 28px; width: min(680px, calc(100vw - 24px)); max-height: calc(100svh - 24px); overflow: auto; background: #fff; color: #111; box-shadow: 0 30px 80px #0006; }
 dialog#contact-modal::backdrop { background: #000a; }
-dialog#contact-modal h2 { margin-top: 0; }
-.modal-close { position: absolute; top: 10px; right: 14px; background: none; border: 0; font-size: 2rem; line-height: 1; cursor: pointer; color: #555; }
+dialog#contact-modal h2 { margin-top: 22px; }
+/* Sticky so the X stays top-right while the form scrolls; it takes no space of its own. */
+.modal-close { position: sticky; top: 10px; z-index: 2; display: grid; place-items: center; width: 32px; height: 32px; padding: 0 0 3px; margin: 0 -16px -32px auto; background: none; border: 0; font-size: 2rem; line-height: 1; cursor: pointer; color: #555; }
+.modal-close:hover { color: #000; }
 
 /* Collapsible cards: title only, description opens on hover / keyboard focus */
 .card.peek { align-self: start; transition: box-shadow .25s ease, border-color .25s ease; }
