@@ -83,7 +83,7 @@ const schema = [
       <h2>Frequently asked questions</h2>
       {s.faqs.map((f) => (
         <details style="border-bottom:1px solid var(--line);padding:14px 0">
-          <summary style="cursor:pointer;font-weight:600">{f.q}</summary>
+          <summary style="cursor:pointer;font-weight:600"><h3 style="display:inline;font:inherit;margin:0">{f.q}</h3></summary>
           <p class="muted" style="margin:10px 0 0">{f.a}</p>
         </details>
       ))}

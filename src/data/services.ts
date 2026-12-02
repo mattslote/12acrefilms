@@ -22,10 +22,10 @@ export const services: Service[] = [
     name: 'Live Stream & Live Event Production',
     short: 'Multi-camera live streaming for conferences, galas, webinars and hybrid events.',
     eyebrow: 'Live streaming · Live events · Event videography',
-    h1: 'Live stream & live event video production in Spokane',
-    metaTitle: 'Live Stream & Event Videography in Spokane',
-    description: 'Multi-camera live streaming for conferences, galas and speaker events in Spokane, WA. Stream to YouTube, Facebook or LinkedIn, plus a recording.',
-    lead: "Your event, on screen for everyone who couldn't be in the room. 12 Acre Films provides professional live streaming, multi-camera event videography, and recording for businesses, nonprofits, schools, and organizations across Spokane and the Inland Northwest.",
+    h1: 'Spokane live streaming & multi-camera event video production',
+    metaTitle: 'Spokane Live Streaming Company | From $850',
+    description: 'Spokane livestream company: multi-camera live switching, 1080p streaming to any platform or custom event page, plus a recording. From $850.',
+    lead: "Your event, on screen for everyone who couldn't be in the room. 12 Acre Films is a Spokane livestream company providing multi-camera live streaming, live switching, event coverage, and recording for businesses, nonprofits, schools, and organizations in Spokane, Spokane Valley, and across the Inland Northwest.",
     cta: 'Get a live event quote',
     sections: [
       {
@@ -33,6 +33,45 @@ export const services: Service[] = [
         paras: [
           "A live stream is your one shot. There is no retake, so the camera work, audio, and connection all have to hold up while the event is happening. I handle the technical side so you can focus on your speakers, your guests, and your message.",
           "Whether you need a single-camera webinar, a multi-camera conference stream, or a hybrid event that serves both the room and a remote audience, the setup is planned around your venue, your program, and where your viewers will be watching.",
+        ],
+      },
+      {
+        h2: 'Multi-camera livestreaming and live switching',
+        paras: [
+          'Every multi-camera livestream is switched live between speakers, wide shots, and audience reactions by professional camera operators, so viewers at home see the event the way people in the room do. Clean audio, on-screen graphics, and a backup plan for connectivity are part of the setup.',
+          'Streams go out in full 1080p HD, and the same multi-camera setup records the full event, so you leave with a finished recording as well as a live stream.',
+        ],
+      },
+      {
+        h2: 'Event coverage in Spokane and Spokane Valley',
+        paras: [
+          'As a Spokane livestream company, we cover conferences, galas, school and graduation ceremonies, panels, town halls, concerts, church services, webinars, and hybrid events in Spokane, Spokane Valley, and throughout the Inland Northwest. Tell us the date and venue and we will plan the coverage around it.',
+        ],
+      },
+      {
+        h2: 'Live streaming by city',
+        paras: [
+          'We stream events in [Spokane](/live-events/spokane), [Spokane Valley](/live-events/spokane-valley), and the West Plains towns of [Cheney](/live-events/cheney), [Airway Heights](/live-events/airway-heights), and [Medical Lake](/live-events/medical-lake), as well as [Coeur d\'Alene](/live-events/coeur-d-alene), [Post Falls](/live-events/post-falls), and [Pullman](/live-events/pullman), and across the Inland Northwest. Each city page covers local venues, events, and pricing.',
+        ],
+      },
+      {
+        h2: 'Live stream pricing',
+        paras: [
+          'Prices below are for events under 3 hours, which are priced as a half day. Events over 3 hours are priced as a full day, at about 1.75 times the half-day price.',
+        ],
+        bullets: [
+          '2 cameras, record and live stream: $850',
+          '3 cameras, record and live stream: $1,350, which includes a second camera operator',
+          '2 cameras, record only: $600',
+          '3 cameras, record only: $750',
+          'Second camera operator: add $250 to any package',
+          'Highlight edit of the key moments from your event: add $750',
+        ],
+      },
+      {
+        h2: 'Custom landing pages for your live event',
+        paras: [
+          'Instead of sending viewers to a social media page, we can build a custom landing page for your event with the live stream embedded. Your audience gets one simple link to watch, and the page can carry your event name, branding, schedule, sponsors, and the recording afterward. We can also stream to any platform you already use, so the stream can run on your landing page and on YouTube, Facebook, LinkedIn, or Vimeo at the same time.',
         ],
       },
       {
@@ -53,7 +92,8 @@ export const services: Service[] = [
         bullets: [
           'Multi-camera production with professional camera operators and live switching between angles',
           "Clean audio from wireless lavaliers, handheld mics, and feeds from the venue's sound system",
-          'Streaming to YouTube Live, Facebook Live, LinkedIn Live, your own website, or several destinations at once',
+          '1080p HD streaming to any platform: YouTube Live, Facebook Live, LinkedIn Live, Vimeo, your own website, or several destinations at once',
+          'A custom landing page for your event with the live stream embedded, so your audience has one link to watch',
           'On-screen graphics such as titles, speaker names, sponsor logos, and slides',
           'A full recording of the event, with optional edited highlights and social media clips',
           'A pre-event walkthrough of the venue, connection plan, and run-of-show',
@@ -84,11 +124,16 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What does live stream video production include?', a: 'Professional camera operation, switching between cameras, audio capture, optional graphics and lower-thirds, and a connectivity plan, delivered to the platform your audience already uses. We talk through your goals first and build the setup around them.' },
-      { q: 'Can you stream to YouTube, Facebook, LinkedIn or our own website?', a: 'Yes. We can stream to one or several destinations at once, or embed the stream on your own website, depending on where your audience is.' },
+      { q: 'Can you stream to YouTube, Facebook, LinkedIn or our own website?', a: 'Yes. We can stream in 1080p HD to any platform, including YouTube, Facebook, LinkedIn, and Vimeo, to one or several destinations at once, or embed the stream on your own website or a custom landing page, depending on where your audience is.' },
       { q: 'Do you also record the event?', a: 'Yes. We record the event as part of the live production, and can edit highlights, speaker clips, or a full-length version afterward for social media and your website.' },
       { q: 'What kinds of events do you cover?', a: 'Conferences, speaker series and TEDx-style talks, nonprofit galas and fundraisers, corporate meetings and employee summits, panel discussions, school and university events, concerts and performances, and community events.' },
       { q: 'Do you handle hybrid events with in-person and online audiences?', a: 'Yes. A hybrid event is planned so the people in the room and the people watching online both get a good experience.' },
       { q: 'Where do you work?', a: "Based in Spokane, WA, we regularly travel to Spokane Valley, Liberty Lake, Coeur d'Alene, Cheney, Pullman and Moscow, the Tri-Cities, Yakima, Missoula, and communities throughout the Inland Northwest." },
+      { q: 'What does a livestream company in Spokane do?', a: 'We bring the cameras, audio, switching, and streaming connection to your event, stream it live to your audience, and record it. You focus on your speakers and guests while we handle the technical side.' },
+      { q: 'Do you provide camera operators and a live switcher?', a: 'Yes. Multi-camera events include professional camera operators and live switching between angles, plus graphics such as speaker names and sponsor logos if you want them.' },
+      { q: 'Can you build a landing page for our live stream?', a: 'Yes. We can create a custom landing page for your event with the live stream embedded, so your audience has a single link to watch. It can include your branding, schedule, and sponsors, and carry the recording afterward.' },
+      { q: 'What quality is the live stream?', a: 'We stream in 1080p HD, with clean audio from wireless lavaliers, handheld mics, or a feed from the venue sound system.' },
+      { q: 'How much does live streaming an event cost?', a: 'Multi-camera live streaming starts at $850 for a half day (under 3 hours) with 2 cameras, recording included. Three cameras with a second camera operator is $1,350, and events over 3 hours are priced as a full day at about 1.75 times the half-day price. We confirm the final price once we know the date and location.' },
       { q: 'How do we get a quote?', a: 'Tell us the date, location, expected audience, and where you want to stream, and we will put together a quote. The contact form takes about two minutes.' },
     ],
     related: ['funeral-live-streaming', 'corporate-video-production', 'podcast-video-recording', 'teleprompter-operator', 'gear-rental'],
@@ -308,10 +353,10 @@ export const services: Service[] = [
     name: 'Nonprofit & Fundraising Video',
     short: 'Story-driven video for nonprofits, capital campaigns and fundraising events.',
     eyebrow: 'Nonprofit video · Fundraising video · Capital campaigns',
-    h1: 'Nonprofit & fundraising video production in Spokane',
-    metaTitle: 'Nonprofit Fundraising Video in Spokane',
-    description: 'Spokane nonprofit video: fundraising videos, capital campaign films, gala videos and impact stories that move donors. ADDY Award-winning work.',
-    lead: 'Donors give to stories, not statistics. 12 Acre Films produces documentary-style nonprofit video that shares the people behind your mission, in a way that moves viewers to act.',
+    h1: 'Spokane nonprofit video production: fundraising & social impact storytelling',
+    metaTitle: 'Spokane Nonprofit Video Production',
+    description: 'Spokane nonprofit video production: documentary-style fundraising videos, capital campaign films, gala videos and impact stories. ADDY Award-winning.',
+    lead: 'Donors give to stories, not statistics. 12 Acre Films produces documentary-style nonprofit video for Spokane nonprofits and community organizations, sharing the people behind your mission in a way that moves viewers to act.',
     cta: 'Talk about your campaign',
     sections: [
       {
@@ -325,6 +370,8 @@ export const services: Service[] = [
         h2: 'Nonprofit video we produce',
         bullets: [
           'Fundraising and donor appeal videos',
+          'Social-impact campaign videos that show the difference your work makes',
+          'Interview and promotional videos for your programs and services',
           'Capital campaign films',
           'Gala and event videos, including [live streaming of galas](/live-events)',
           'Impact stories and client testimonials',
@@ -332,6 +379,18 @@ export const services: Service[] = [
           'Annual report and year-in-review videos',
           'Short social videos for giving campaigns, such as Giving Tuesday',
           'Organizational history films, using [digitized archival photos and footage](/archival-media-digitization)',
+        ],
+      },
+      {
+        h2: 'Documentary-style storytelling for community organizations',
+        paras: [
+          'Community storytelling works when the people in it are heard. We interview the people your organization serves, the volunteers who show up, and the staff who do the work, then build social-impact videos around their own words and real moments from your programs. The result feels like a documentary, not an ad.',
+        ],
+      },
+      {
+        h2: 'Full-service production, scaled to your budget',
+        paras: [
+          'Nonprofit video production with us is full-service: planning and story development, interviews and filming, editing, and short cuts for social media and your website. We scale the production to your budget, from a focused promotional video or interview to a full capital campaign film, and we will tell you honestly what is possible at each level.',
         ],
       },
       {
@@ -344,6 +403,9 @@ export const services: Service[] = [
     faqs: [
       { q: 'Do you have experience with nonprofit video?', a: 'Yes. Nonprofit video is a core part of our work, including award-winning projects and capital campaign films.' },
       { q: 'Can you film our fundraising event?', a: 'Yes, and we can also live stream it. See our live event production page.' },
+      { q: 'How much does a nonprofit video cost?', a: 'It depends on the length, the number of interviews and shoot days, and how many versions you need for social media and events. We work with a range of budgets, including smaller productions, and can suggest what fits yours. Tell us your goals and budget range through the contact form.' },
+      { q: 'What does full-service nonprofit video production include?', a: 'Story planning, interviews and filming, editing, and short cuts for social media, your website, and fundraising events, all handled by one small team.' },
+      { q: 'Do you make social-impact videos for community organizations?', a: 'Yes. We produce documentary-style stories, promotional videos, and interview-based videos for nonprofits and community organizations across Spokane and the Inland Northwest.' },
       { q: 'Can you work with our strategist or agency?', a: 'Yes. We regularly collaborate with strategists and other creative partners.' },
     ],
     related: ['corporate-video-production', 'live-events', 'interview-testimonial-video', 'social-media-video'],
@@ -453,16 +515,16 @@ export const services: Service[] = [
     name: 'Podcast Production & Recording',
     short: 'Video and audio podcast recording, editing and clips, on location or studio-style.',
     eyebrow: 'Podcast production · Video podcasts · Audio podcasts',
-    h1: 'Podcast production & recording in Spokane',
-    metaTitle: 'Podcast Production in Spokane, WA',
-    description: 'Podcast production in Spokane, WA: multi-camera video podcasts, audio recording, editing, show clips and on-location setups for businesses and creators.',
-    lead: 'A podcast is one of the best ways to build an audience and a reputation. We bring cameras, lights, and studio-quality microphones, then record, edit, and package your show so you can focus on the conversation.',
+    h1: 'Spokane podcast production: recording, editing & publishing',
+    metaTitle: 'Spokane Podcast Studio & Video Production',
+    description: 'Spokane podcast production: multi-camera video podcasts, Shure MV7 audio, editing, social clips and free publishing. Episodes from $350.',
+    lead: 'A podcast is one of the best ways to build an audience and a reputation. We bring cameras, lights, and Shure MV7 podcast microphones for high-quality audio, then record, edit, and publish your show, whether you are a solo host, co-hosts, or an interview show, so you can focus on the conversation.',
     cta: 'Plan your podcast',
     sections: [
       {
         h2: 'Video podcasts and audio podcasts, set up properly',
         paras: [
-          'We set up cameras, lighting, and microphones for the number of hosts and guests you have, in your office, your venue, or a space we find together. Clean audio comes first, because audiences forgive imperfect video much more readily than bad sound.',
+          'We set up cameras, lighting, and microphones for the number of hosts and guests you have, in your office, your venue, or a space we find together. Clean audio comes first, because audiences forgive imperfect video much more readily than bad sound, so every host and guest is recorded with high-quality Shure MV7 podcast microphones.',
           'Choose a video podcast to publish on YouTube and social platforms, an audio-only podcast for Apple Podcasts and Spotify, or both from the same recording.',
         ],
       },
@@ -488,6 +550,25 @@ export const services: Service[] = [
         ],
       },
       {
+        h2: 'Podcast pricing and packages',
+        paras: [
+          'Podcast production starts at $350 per episode. Here is how the pricing breaks down:',
+        ],
+        bullets: [
+          '$350 per episode: recording, editing with one camera, and free publishing to Spotify, Apple Podcasts, YouTube (with access to your channel), and other popular platforms',
+          'Extra cameras: $75 per camera, per episode, up to four cameras',
+          'Vertical social clips: $75 each, up to three per episode, and the third one is free',
+          'Podcast studio: add $200 per episode. Recording in your own space has no studio fee',
+          'Show development (format, structure, and launch planning): $500 one time, free with a term of 12 months or longer',
+        ],
+      },
+      {
+        h2: 'Estimate your podcast cost',
+        paras: [
+          'Pick how often you record and how long the show will run, and the [podcast cost estimator](https://spopod.com/pricing) gives you a per-episode and monthly estimate. Those prices are for a standard interview-style podcast. Produced or narrative podcasts, with scripting or heavy sound design, are priced per hour of production and start with a conversation. Final pricing depends on hosts and guests, location, and how much editing the show needs. Our dedicated podcast site, [Spokane Podcast](https://spopod.com), has the full details.',
+        ],
+      },
+      {
         h2: 'Beyond the single episode',
         paras: [
           'Podcast footage can fuel [social media clips](/social-media-video), and a launch event can be [live streamed](/live-events). If your show is part of a brand or marketing push, we can connect it to your [commercial video](/corporate-video-production). Need audio ads for your show or another? See [radio commercial production](/radio-commercial-production). Browse the full [gear list](/gear-list).',
@@ -499,6 +580,11 @@ export const services: Service[] = [
       { q: 'Do you edit the episodes?', a: 'Yes, and we can also create short clips for social media.' },
       { q: 'Do you record video or audio only?', a: 'Either, or both. Many clients choose video so they can publish to YouTube and social platforms as well as audio platforms.' },
       { q: 'Can you help us start a podcast from scratch?', a: 'Yes. We can help with format, recording, editing, and delivery to your hosting platform.' },
+      { q: 'What microphones do you use to record podcasts?', a: 'We record high-quality audio with Shure MV7 podcast microphones, plus a multi-track field recorder, and wireless lavaliers or handhelds for guests who are on the move.' },
+      { q: 'How much does podcast production cost in Spokane?', a: 'Podcast production starts at $350 per episode, including recording, editing with one camera, and free publishing to Spotify, Apple Podcasts, YouTube, and other platforms. Extra cameras are $75 each per episode, vertical clips are $75 each with the third free, and a studio adds $200 per episode. See the podcast cost estimator at spopod.com/pricing.' },
+      { q: 'Do you have a podcast recording studio in Spokane?', a: 'We record in a studio-style setup for $200 more per episode, or at your office, venue, or another space with no studio fee.' },
+      { q: 'Do you publish the podcast for us?', a: 'Yes. Publishing to Spotify, Apple Podcasts, and other platforms is included, and we publish to YouTube once you give us access to your channel.' },
+      { q: 'Do you produce scripted or narrative podcasts?', a: 'Yes. Produced and narrative podcasts are priced per hour of production and start with a conversation about the show.' },
     ],
     related: ['radio-commercial-production', 'social-media-video', 'live-events', 'gear-rental'],
   },
@@ -712,10 +798,10 @@ export const services: Service[] = [
     "name": "Archival Media Digitization",
     "short": "Digitize VHS home videos, photos, slides, 35mm and medium format film, DVDs and CDs.",
     "eyebrow": "Digitization \u00b7 Archival media \u00b7 Preserve your memories",
-    "h1": "Archival media digitization in Spokane",
-    "metaTitle": "Photo, Film & Video Digitizing in Spokane",
-    "description": "Digitize VHS and U-matic tapes, photos, slides, 35mm and medium format film, DVDs and CDs in Spokane, WA. Save your memories before the media fades.",
-    "lead": "Tapes degrade, film fades, and discs fail. 12 Acre Films digitizes your archival media (VHS and U-matic tapes, photo prints, film slides, 35mm and medium format film, DVDs, and CDs) so your memories are saved, shareable, and safe.",
+    "h1": "Archival media digitization in Spokane: video tape, film, photos & slides",
+    "metaTitle": "Video Tape, Film & Photo Digitizing Spokane",
+    "description": "Digitize VHS, Hi8, MiniDV, 8mm and 16mm film, photos, slides, negatives, cassettes, DVDs and CDs in Spokane, WA. Photos from $0.75.",
+    "lead": "Tapes degrade, film fades, and discs fail. 12 Acre Films digitizes your archival media (VHS, Hi8, MiniDV and U-matic tapes, 8mm and 16mm film, photo prints, slides, negatives, audio cassettes, DVDs, and CDs) in Spokane and Spokane Valley so your memories are saved, shareable, and safe.",
     "cta": "Get a digitizing quote",
     "sections": [
       {
@@ -735,12 +821,22 @@ export const services: Service[] = [
         "h2": "What we digitize",
         "bullets": [
           "[VHS home videos](/vhs-to-digital): tapes to digital video files",
+          "Hi8 and MiniDV camcorder tapes to digital video files",
+          "8mm and 16mm film transfer to digital",
+          "Audio cassettes to digital audio files",
+          "Photo negatives and slides, scanned at $2.00 each",
       "[U-matic 3/4-inch tape](/umatic-to-digital): professional videotape to digital files",
           "[Photo scanning](/photo-scanning): prints and albums to high-quality digital images",
           "[Film slides](/film-slide-scanning): 35mm slides and slide trays to digital",
           "[35mm film](/35mm-film-scanning): negatives and film strips to digital images",
           "[Medium format film](/medium-format-film-scanning): roll film negatives and transparencies to digital",
           "[DVDs and CDs](/dvd-cd-transfer): home-burned discs transferred to files you can keep"
+        ]
+      },
+      {
+        "h2": "Digitizing prices",
+        "paras": [
+          "Photo, slide and negative scanning is priced per item: prints up to 5x7 are $0.75 each, larger prints are $1.25, 35mm slides and negatives are $2.00 each, and album pages are $4.00 per page (captions and handwriting included). Photo scanning orders have a $100 minimum. See the full [photo scanning prices](/photo-scanning) or use the [price estimator at Old Box of Tapes](https://oldboxoftapes.com/photo-scanning/). Video tape, film, audio cassette, DVD and CD transfers are quoted by format and quantity."
         ]
       },
       {
@@ -773,14 +869,14 @@ export const services: Service[] = [
       {
         "h2": "Formats we digitize",
         "paras": [
-          "Pick your format for details: [VHS tapes](/vhs-to-digital), [U-matic tapes](/umatic-to-digital), [photo scanning](/photo-scanning), [film slides](/film-slide-scanning), [35mm film](/35mm-film-scanning), [medium format film](/medium-format-film-scanning), and [DVDs and CDs](/dvd-cd-transfer). Not sure what you have? Describe it or bring a sample and I will help identify it."
+          "Pick your format for details: [VHS, Hi8 and MiniDV tapes](/vhs-to-digital), [U-matic tapes](/umatic-to-digital), [photo scanning](/photo-scanning), [film slides](/film-slide-scanning), [35mm film](/35mm-film-scanning), [medium format film](/medium-format-film-scanning), and [DVDs and CDs](/dvd-cd-transfer). Not sure what you have? Describe it or bring a sample and I will help identify it."
         ]
       }
     ],
     "faqs": [
       {
         "q": "What can you digitize?",
-        "a": "VHS home videos, photo prints, film slides, 35mm film, medium format film, DVDs, and CDs."
+        "a": "VHS, Hi8, MiniDV and U-matic tapes, 8mm and 16mm film, photo prints and albums, slides, negatives, 35mm and medium format film, audio cassettes, DVDs, and CDs."
       },
       {
         "q": "Do I get my originals back?",
@@ -800,11 +896,11 @@ export const services: Service[] = [
       },
       {
         "q": "How much does digitizing cost?",
-        "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
+        "a": "Photo scanning is $0.75 per print up to 5x7, $1.25 for larger prints, $2.00 per 35mm slide or negative, and $4.00 per album page, with a $100 minimum order. Video tape, film, and audio transfers are quoted by format and quantity. Tell me what you have, roughly how many, and I will give you a quote."
       },
       {
         "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -822,10 +918,10 @@ export const audiences: Service[] = [
     name: 'Video for Small Business',
     short: 'Affordable, professional video built for small business owners who have never made a video before.',
     eyebrow: 'Small business video · Spokane',
-    h1: 'Video production for small businesses in Spokane',
-    metaTitle: 'Small Business Video Production in Spokane',
-    description: 'Spokane small business video: brand videos, testimonials, social content and commercials with professional quality at a small-business price.',
-    lead: "You are good at running a business, not at video production, and that is fine. 12 Acre Films works with small business owners to make professional video that fits your goals and your budget, without the big agency price tag.",
+    h1: 'Small business video production in Spokane: promotional videos, commercials & brand storytelling',
+    metaTitle: 'Spokane Small Business Video Production',
+    description: 'Spokane small business video: documentary-style brand stories, promotional videos, commercials and social content at a small-business price.',
+    lead: "You are good at running a business, not at video production, and that is fine. 12 Acre Films is an independent Spokane video production company that works with small business owners to make promotional videos, commercials, and social media content that fit your goals and your budget, without the big agency price tag.",
     cta: 'Start a conversation',
     sections: [
       {
@@ -840,11 +936,24 @@ export const audiences: Service[] = [
         bullets: [
           'A brand or "about us" video for your website',
           'Customer testimonials, from [interview shoots](/interview-testimonial-video)',
-          'Service and product explainers',
+          'Promotional videos and business marketing films',
+          'Product demonstration and service explainer videos',
           'A year of [social media video content](/social-media-video) from one or two shoot days',
           'Local [TV and web commercials](/tv-commercial-production) and [radio spots](/radio-commercial-production)',
-          'Team, hiring, and culture videos',
+          'Recruiting, hiring, and team culture videos',
           'Aerial footage of your location from [drone video](/aerial-drone-video)',
+        ],
+      },
+      {
+        h2: 'Documentary-style brand storytelling',
+        paras: [
+          'The most effective small business videos tell the real story behind a company: who is behind it, why you do the work, and what your customers say. We shoot in a documentary style, with real people and real places, so your brand storytelling feels honest instead of staged. That same footage becomes your website video, your social media content, and your commercials.',
+        ],
+      },
+      {
+        h2: 'An independent Spokane video production company',
+        paras: [
+          '12 Acre Films is an independent, locally owned production company. You work directly with the person who plans and films your project, not an account manager, and you get marketing videos made specifically for your business.',
         ],
       },
       {
@@ -866,6 +975,8 @@ export const audiences: Service[] = [
     faqs: [
       { q: 'I have never made a video. Where do I start?', a: 'With a conversation. Tell me about your business and what you want to happen, and I will recommend a simple first video and walk you through the process.' },
       { q: 'How much does a small business video cost?', a: 'It depends on length, locations, and number of videos. Tell me your goals and budget and I will put together a quote that fits.' },
+      { q: 'What kinds of videos do small businesses in Spokane use for marketing?', a: 'The most common are a brand or about-us video for your website, customer testimonials, product and service demonstrations, social media content, local commercials, and recruiting videos. A single shoot day can often produce several of them.' },
+      { q: 'Are you an independent video production company?', a: 'Yes. 12 Acre Films is an independent production company based in Spokane, and you work directly with the person filming your project.' },
       { q: 'Do I need a script?', a: 'No. I can help you shape the message, and for scripted videos we can add a teleprompter operator.' },
       { q: 'Can I get video for social media without a huge investment?', a: 'Yes. A single planned shoot day can produce weeks of social content.' },
     ],
@@ -1037,9 +1148,9 @@ export const formats: Service[] = [
     "name": "VHS to Digital",
     "short": "Convert VHS home videos to digital files you can watch, share and keep.",
     "eyebrow": "VHS to digital \u00b7 Home video transfer \u00b7 Tape digitizing",
-    "h1": "VHS to digital video transfer in Spokane",
-    "metaTitle": "VHS to Digital Transfer in Spokane, WA",
-    "description": "Convert VHS home movies to digital files in Spokane, WA. Save birthdays, weddings and holidays from aging tapes, ready to watch, share and back up.",
+    "h1": "VHS, Hi8 & MiniDV to digital video transfer in Spokane",
+    "metaTitle": "VHS, Hi8 & MiniDV to Digital in Spokane",
+    "description": "Convert VHS, Hi8 and MiniDV home videos to digital in Spokane, WA. Save birthdays, weddings and holidays from aging tapes.",
     "lead": "Your family's home videos are stored on magnetic tape, and tape does not last forever. We transfer your VHS tapes to digital files so birthdays, weddings, holidays, and everyday moments are saved and easy to share.",
     "cta": "Get a digitizing quote",
     "sections": [
@@ -1053,6 +1164,7 @@ export const formats: Service[] = [
       {
         "h2": "What we transfer",
         "bullets": [
+          "VHS, Hi8, and MiniDV camcorder tapes",
           "Family home videos: birthdays, holidays, vacations, and everyday life",
           "Weddings, graduations, recitals, and sports events",
           "School, church, and community recordings",
@@ -1088,7 +1200,7 @@ export const formats: Service[] = [
       },
       {
         "q": "Can you transfer other tape formats?",
-        "a": "Please ask. Tell me what format you have and I will let you know if I can help."
+        "a": "Yes. Along with VHS we transfer Hi8 and MiniDV camcorder tapes, and U-matic 3/4-inch tape. Have VHS-C, Digital8, or Betamax? Ask, and tell me what format you have so I can let you know if I can help."
       },
       {
         "q": "Can you make a video from my old tapes?",
@@ -1096,11 +1208,11 @@ export const formats: Service[] = [
       },
       {
         "q": "How much does digitizing cost?",
-        "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
+        "a": "Video tape transfers are quoted by the format and how many tapes you have. Tell me what you have, roughly how many, and I will give you a quote. Photo, slide, and negative scanning has set per-item prices, listed on the photo scanning page."
       },
       {
         "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1116,8 +1228,8 @@ export const formats: Service[] = [
     "short": "Scan photo prints and albums into high-quality digital images.",
     "eyebrow": "Photo scanning \u00b7 Print digitizing \u00b7 Family photos",
     "h1": "Photo scanning & digitizing in Spokane",
-    "metaTitle": "Photo Scanning in Spokane, WA",
-    "description": "Photo scanning in Spokane, WA: digitize family photo prints and albums into high-quality digital images you can share, print, and back up.",
+    "metaTitle": "Photo Scanning in Spokane, Prints from $0.75",
+    "description": "Photo scanning in Spokane and Spokane Valley: prints from $0.75, albums, slides and negatives, with color correction and restoration. $100 minimum.",
     "lead": "Boxes of photographs fade, yellow, and get lost. We scan your photo prints into high-quality digital images so your family history is preserved, organized, and easy to share.",
     "cta": "Get a digitizing quote",
     "sections": [
@@ -1136,6 +1248,29 @@ export const formats: Service[] = [
           "Historic and family heirloom photographs",
           "Business, church, school, and organization archives",
           "Photos for a memorial slideshow or [tribute video](/funeral-live-streaming)"
+        ]
+      },
+      {
+        "h2": "Photo scanning prices",
+        "bullets": [
+          "Photo print, up to 5x7: $0.75 each",
+          "Photo print, over 5x7: $1.25 each",
+          "35mm slide or negative: $2.00 each",
+          "Album page, up to 12x12: $4.00 per page, with captions and handwriting included",
+          "Album page, over 12x12: $6.00 per page",
+          "Individual photo from an album page (optional add-on): $0.50 each",
+          "Minimum order: $100"
+        ]
+      },
+      {
+        "h2": "Color correction and photo restoration",
+        "bullets": [
+          "Basic color correction: $0.50 each (per page, print, slide, or crop, any size)",
+          "AI restoration: $1.00 per photo (automated, with no guarantee on quality)",
+          "Manual restoration: $5.00 per photo"
+        ],
+        "paras": [
+          "These are estimates. I confirm the final price once I see what you have. You can also use the [photo scanning price estimator at Old Box of Tapes](https://oldboxoftapes.com/photo-scanning/) to work out a total."
         ]
       },
       {
@@ -1158,11 +1293,11 @@ export const formats: Service[] = [
     "faqs": [
       {
         "q": "Can you scan photos in albums?",
-        "a": "Please ask. Tell me about the albums and I will let you know the best way to handle them."
+        "a": "Yes. Albums and scrapbooks are scanned page by page at $4.00 per page for pages up to 12x12 inches (captions and handwriting included) and $6.00 for larger pages. You can add individual photos from an album page for $0.50 each."
       },
       {
         "q": "Do you scan old and damaged photos?",
-        "a": "Yes, handled with care. Ask about retouching or restoration if the photos are damaged."
+        "a": "Yes, handled with care. Basic color correction is $0.50 each, AI restoration is $1.00 per photo, and manual restoration is $5.00 per photo."
       },
       {
         "q": "Can you turn my photos into a slideshow video?",
@@ -1173,12 +1308,12 @@ export const formats: Service[] = [
         "a": "Yes. Your originals are returned to you."
       },
       {
-        "q": "How much does digitizing cost?",
-        "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
+        "q": "How much does photo scanning cost?",
+        "a": "Prints up to 5x7 are $0.75 each, larger prints are $1.25, 35mm slides and negatives are $2.00 each, and album pages are $4.00 each. Photo scanning orders have a $100 minimum. The final price is confirmed once I see what you have."
       },
       {
         "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1194,8 +1329,8 @@ export const formats: Service[] = [
     "short": "Scan 35mm film slides and slide trays into digital images.",
     "eyebrow": "Slide scanning \u00b7 Film slides \u00b7 35mm slides",
     "h1": "Film slide scanning in Spokane",
-    "metaTitle": "35mm Slide Scanning in Spokane, WA",
-    "description": "Slide scanning in Spokane, WA: digitize 35mm film slides and carousel trays into digital images. Save decades of family vacations and memories.",
+    "metaTitle": "Slide & Negative Scanning in Spokane, WA",
+    "description": "Slide and negative scanning in Spokane, WA: 35mm slides, carousel trays and negatives to digital for $2.00 each, with optional color correction.",
     "lead": "Slide trays in the closet hold some of the most vivid photographs your family ever took, and they are impossible to enjoy without a projector. We scan your film slides to digital so they can be seen, shared, and saved.",
     "cta": "Get a digitizing quote",
     "sections": [
@@ -1210,10 +1345,22 @@ export const formats: Service[] = [
         "h2": "What we scan",
         "bullets": [
           "35mm film slides, in mounts",
+          "35mm and medium format film negatives",
           "Slides in carousel trays and boxes",
           "Family vacations, holidays, and weddings",
           "Travel, scientific, and educational slide collections",
           "Church, school, and organization archives"
+        ]
+      },
+      {
+        "h2": "Slide and negative scanning prices",
+        "bullets": [
+          "35mm slide or negative: $2.00 each",
+          "Basic color correction: $0.50 each, for faded or shifted slides",
+          "Minimum order: $100"
+        ],
+        "paras": [
+          "These are estimates, and I confirm the final price once I see what you have. Use the [price estimator at Old Box of Tapes](https://oldboxoftapes.com/photo-scanning/) to work out a total."
         ]
       },
       {
@@ -1240,7 +1387,7 @@ export const formats: Service[] = [
       },
       {
         "q": "Can you scan slides that have faded?",
-        "a": "We scan what is there and can talk about color correction. Ask about options for faded slides."
+        "a": "We scan what is there. Basic color correction is $0.50 each and can help with faded or color-shifted slides."
       },
       {
         "q": "Do I get my slides back?",
@@ -1251,12 +1398,12 @@ export const formats: Service[] = [
         "a": "Yes. We can build a slideshow video with music."
       },
       {
-        "q": "How much does digitizing cost?",
-        "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
+        "q": "How much does slide scanning cost?",
+        "a": "35mm slides and negatives are $2.00 each, with a $100 minimum order. Basic color correction is $0.50 each. The final price is confirmed once I see what you have."
       },
       {
         "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [

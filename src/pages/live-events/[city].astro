@@ -1,0 +1,123 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { areaBySlug, type Area } from '../../data/areas';
+import { liveCities } from '../../data/liveCities';
+import site from '../../data/site.json';
+
+export function getStaticPaths() {
+  return liveCities.map((slug) => ({ params: { city: slug }, props: { a: areaBySlug[slug] } }));
+}
+const { a } = Astro.props as { a: Area };
+const home = a.drive === 'home base';
+const where = `${a.name}, ${a.state}`;
+const url = `https://www.12acrefilms.com/live-events/${a.slug}`;
+const liveUse = a.uses.find(([s]) => s === 'live-events');
+const liveText = liveUse ? liveUse[1] : 'Multi-camera live streaming for conferences, ceremonies, and community events';
+const list = (xs: string[]) => xs.length < 3 ? xs.join(' and ') : xs.slice(0, -1).join(', ') + ', and ' + xs[xs.length - 1];
+const nearby = a.nearby.map((s) => areaBySlug[s]).filter(Boolean);
+const nearbyHref = (s: string) => (liveCities.includes(s) ? `/live-events/${s}` : `/areas/${s}`);
+const travel = home
+  ? `We are based in ${a.name}, so planning, venue walkthroughs, and setup are easy to do in person.`
+  : `${a.name} is ${a.drive} from our Spokane base. Send us the date and location and we will plan around the venue.`;
+
+const faqs = [
+  { q: `Do you live stream events in ${a.name}?`, a: home
+    ? `Yes. 12 Acre Films is based in ${a.name}. ${liveText}. Send the date, location, and expected audience and we will put together a quote.`
+    : `Yes. ${a.name} is ${a.drive} from our Spokane base. ${liveText}. Send the date, location, and expected audience and we will put together a quote.` },
+  { q: `How much does live streaming an event in ${a.name} cost?`, a: 'Multi-camera live streaming starts at $850 for a half day (under 3 hours) with 2 cameras, recording included. Three cameras with a second camera operator is $1,350, and events over 3 hours are priced as a full day at about 1.75 times the half-day price. We confirm the final price once we know the date and location.' },
+  { q: 'What quality is the live stream, and where can you stream?', a: 'We stream in 1080p HD to any platform, including YouTube, Facebook, LinkedIn, and Vimeo, to one or several destinations at once, or embed the stream on your own website.' },
+  { q: 'Can you build a landing page for our live stream?', a: 'Yes. We can create a custom landing page for your event with the live stream embedded, so your audience has a single link to watch. It can include your branding, schedule, and sponsors, and carry the recording afterward.' },
+  { q: 'Do you provide camera operators and a live switcher?', a: 'Yes. Multi-camera events include professional camera operators and live switching between angles, plus graphics such as speaker names and sponsor logos if you want them.' },
+];
+const title = `Live Streaming in ${where} | Multi-Camera Event Coverage`;
+const description = `Live streaming in ${where}: multi-camera live switching and 1080p streaming to YouTube, Facebook, LinkedIn, Vimeo or a custom event page, plus a full recording. From $850. Call ${site.phone}.`;
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Service', name: `Live streaming in ${where}`, serviceType: 'Live stream & live event production', url,
+    provider: { '@type': 'LocalBusiness', name: '12 Acre Films', url: 'https://www.12acrefilms.com', telephone: site.phone },
+    areaServed: { '@type': 'City', name: a.name, containedInPlace: { '@type': 'AdministrativeArea', name: a.county } },
+    description,
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.12acrefilms.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Live Stream & Live Event Production', item: 'https://www.12acrefilms.com/live-events' },
+    { '@type': 'ListItem', position: 3, name: a.name, item: url },
+  ] },
+];
+---
+<Base title={title} description={description} schema={schema}>
+  <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: 'Live Stream & Live Event Production', href: '/live-events' }, { label: a.name }]} />
+
+  <section class="hero" style="padding-top:70px">
+    <div class="wrap">
+      <p class="eyebrow">Live streaming · {a.region} · {a.county}, {a.state}</p>
+      <h1>Live streaming &amp; multi-camera event coverage in {a.name}, {a.state}</h1>
+      <p class="lead">{liveText}. 12 Acre Films is a Spokane livestream company that streams in 1080p, switches between cameras live, and records the full event. {travel}</p>
+      <div class="actions">
+        <a class="btn" href="/contact">Get a live stream quote for {a.name}</a>
+        <a class="btn ghost" href={`tel:${site.phoneHref}`}>Call {site.phone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:88px">
+    <div class="wrap narrow prose">
+      <h2>Live streaming for {a.name} events</h2>
+      <p>{a.name} has a local economy built around {list(a.sectors)}. Here is how live streaming usually fits: {liveText.charAt(0).toLowerCase() + liveText.slice(1)}.</p>
+      <p>Every event is planned around your venue, your program, and where your viewers will be watching, whether that is YouTube, Facebook, LinkedIn, Vimeo, your own website, or a custom landing page for the event.</p>
+
+      <h2 style="margin-top:48px">Places and events we plan around in {a.name}</h2>
+      <p>Knowing the room matters for cameras, audio, and internet. These are some of the places and organizations in and around {a.name} that come up in projects like ours:</p>
+      <ul>{a.places.map((p) => <li>{p}</li>)}</ul>
+      <p>Local events that often call for video or live streaming include {list(a.events)}.</p>
+
+      <h2 style="margin-top:48px">What is included</h2>
+      <ul>
+        <li>Multi-camera production with professional camera operators and live switching between angles</li>
+        <li>1080p HD streaming to any platform, or several at once</li>
+        <li>Clean audio from wireless lavaliers, handheld mics, and the venue sound system</li>
+        <li>On-screen graphics such as titles, speaker names, sponsor logos, and slides</li>
+        <li>A custom landing page for your event with the live stream embedded, if you want one</li>
+        <li>A full recording of the event, with optional edited highlights and social clips</li>
+        <li>A pre-event walkthrough of the venue, connection plan, and run-of-show</li>
+      </ul>
+
+      <h2 style="margin-top:48px">Live stream pricing</h2>
+      <p>Prices are for events under 3 hours, which are priced as a half day. Events over 3 hours are priced as a full day, at about 1.75 times the half-day price. We confirm the final price once we know the date and location.</p>
+      <ul>
+        <li>2 cameras, record and live stream: $850</li>
+        <li>3 cameras, record and live stream: $1,350, which includes a second camera operator</li>
+        <li>2 cameras, record only: $600</li>
+        <li>3 cameras, record only: $750</li>
+        <li>Second camera operator: add $250 to any package</li>
+        <li>Highlight edit of the key moments from your event: add $750</li>
+      </ul>
+      <p>See everything we offer on the main <a href="/live-events">live stream and live event production</a> page, or <a href="/contact">tell us about your event</a>.</p>
+
+      <h2 style="margin-top:48px">Live streaming near {a.name}</h2>
+      <p>We also stream events in {nearby.map((n, i) => <span><a href={nearbyHref(n.slug)}>{n.name}</a>{i < nearby.length - 1 ? ', ' : ''}</span>)}, and across the <a href="/areas">Inland Northwest</a>. For general video production in {a.name}, see our <a href={`/areas/${a.slug}`}>{a.name} page</a>.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap narrow">
+      <h2>Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <details style="border-bottom:1px solid var(--line);padding:14px 0">
+          <summary style="cursor:pointer;font-weight:600"><h3 style="display:inline;font:inherit;margin:0">{f.q}</h3></summary>
+          <p class="muted" style="margin:10px 0 0">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section style="text-align:center">
+    <div class="wrap narrow">
+      <h2>Planning an event in {a.name}?</h2>
+      <p class="muted">Send the date, location, expected audience, and where you want to stream, and we will reply with a quote.</p>
+      <p><a class="btn" href="/contact">Get a live stream quote</a></p>
+    </div>
+  </section>
+</Base>
