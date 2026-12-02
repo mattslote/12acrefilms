@@ -28,6 +28,7 @@ async function handleContact(request, env) {
   const budget = clean(data.budget, 80);
   const timeline = clean(data.timeline, 120);
   const message = clean(data.message, 5000);
+  const estimate = clean(data.estimate, 500);
 
   if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message) {
     return json({ error: 'Please include your name, a valid email, and a message.' }, 400);
@@ -43,6 +44,7 @@ async function handleContact(request, env) {
     ...(timeline ? [`Timeline: ${timeline}`] : []),
     '',
     message,
+    ...(estimate ? ['', '--- Radio estimator ---', estimate] : []),
   ];
 
   const msg = createMimeMessage();

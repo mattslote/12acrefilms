@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import ServiceAreas from './ServiceAreas.astro';
+import RadioEstimator from './RadioEstimator.astro';
 import { bySlug } from '../data/services';
 
 const { s, parent = { label: 'Services', href: '/services' } } = Astro.props;
@@ -67,6 +68,8 @@ const schema = [
           {sec.bullets && <ul>{sec.bullets.map((b) => <li set:html={inline(b)} />)}</ul>}
         </div>
       ))}
+
+      {s.estimator === 'radio' && <RadioEstimator />}
 
       <div style="margin-top:48px">
         <h2>Where we work</h2>

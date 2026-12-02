@@ -36,6 +36,8 @@ import ContactForm from './ContactForm.astro';
       status.className = 'status';
       if (!form.checkValidity()) { form.reportValidity(); return; }
       const data: Record<string, any> = Object.fromEntries(new FormData(form));
+      // Radio estimator (if the visitor used it) rides along in the email, not in the message box.
+      if (w.radioEstimate) data.estimate = w.radioEstimate;
       btn.disabled = true; btn.textContent = 'Sending…';
       try {
         const res = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });

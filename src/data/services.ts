@@ -13,6 +13,7 @@ export interface Service {
   faqs: { q: string; a: string }[];
   related: string[];
   gentle?: boolean;
+  estimator?: 'radio';
 }
 
 export const services: Service[] = [
@@ -608,6 +609,7 @@ export const services: Service[] = [
     description: 'Radio commercial production in Spokane, WA: scripting, voiceover recording, sound design and mixing for radio spots, streaming audio and podcast ads.',
     lead: 'Radio and audio ads reach people while they drive, work, and listen. We write, record, and mix radio commercials and audio ads that sound professional on air and in earbuds.',
     cta: 'Plan your radio spot',
+    estimator: 'radio',
     sections: [
       {
         h2: 'Audio ads that get remembered',
