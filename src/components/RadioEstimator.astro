@@ -1,0 +1,113 @@
+---
+// Placeholder rates: Matt to confirm before this goes live.
+// All amounts are USD. The estimator shows a range (base ± spread), not a quote.
+const RATES = {
+  spot: { 15: 300, 30: 400, 60: 500 },   // production of one finished spot (record, edit, mix)
+  scripting: 150,                         // concept + script, if we write it
+  voice: { client: 0, human: 200, ai: 50 }, // voiceover: client's own voice, human talent, or AI voice
+  music: 75,                              // licensed music / sound design
+  tag: 75,                                // each extra tag or alternate version
+  rush: { none: 1, '48': 1.5, '24': 2 }, // multiplier on the subtotal: 48-hour = 150%, 24-hour = 200%
+  spreadPct: 0.15,                        // range is subtotal -spread / +spread
+};
+---
+<section class="estimator" id="estimate" aria-labelledby="est-h" data-rates={JSON.stringify(RATES)}>
+  <h2 id="est-h">Estimate your radio spot</h2>
+  <p class="muted">A rough range based on what you pick. Final pricing depends on your script, talent and delivery needs.</p>
+  <form onsubmit="return false">
+    <div class="row">
+      <label>Spot length
+        <select name="length">
+          <option value="15">15 seconds</option>
+          <option value="30" selected>30 seconds</option>
+          <option value="60">60 seconds</option>
+        </select>
+      </label>
+      <label>Script
+        <select name="scripting">
+          <option value="0">I have a script</option>
+          <option value="1" selected>Please write it</option>
+        </select>
+      </label>
+    </div>
+    <div class="row">
+      <label>Voiceover
+        <select name="voice">
+          <option value="client">I'll provide the voice</option>
+          <option value="human" selected>Human voice talent</option>
+          <option value="ai">AI voice</option>
+        </select>
+      </label>
+      <label>Music &amp; sound design
+        <select name="music">
+          <option value="0">None</option>
+          <option value="1" selected>Licensed music / effects</option>
+        </select>
+      </label>
+    </div>
+    <div class="row">
+      <label>Extra tags or versions
+        <input name="tags" type="number" min="0" max="20" value="0" inputmode="numeric" />
+      </label>
+      <label>Turnaround
+        <select name="rush">
+          <option value="none" selected>Standard</option>
+          <option value="48">Rush: 48 hours</option>
+          <option value="24">Rush: 24 hours</option>
+        </select>
+      </label>
+    </div>
+  </form>
+  <div class="result" role="status" aria-live="polite">
+    <div class="muted">Estimated range</div>
+    <div class="range" data-range></div>
+  </div>
+  <p class="muted fine">This is an estimate only, not a quote. Real-world costs may vary depending on your project's needs.</p>
+  <a class="btn" href="/contact">Get an exact quote</a>
+</section>
+
+<style>
+  .estimator { margin-top: 48px; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .estimator h2 { margin-top: 0; }
+  .estimator .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .estimator label { display: flex; flex-direction: column; gap: 6px; font-weight: 500; }
+  .estimator .result { margin: 8px 0 4px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .estimator .range { font-size: 2rem; font-weight: 600; color: var(--accent); }
+  .estimator .fine { font-size: .85rem; margin: 0 0 16px; }
+  @media (max-width: 600px) { .estimator .row { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+  const root = document.getElementById('estimate');
+  if (root) {
+    const R = JSON.parse(root.dataset.rates || '{}');
+    const form = root.querySelector('form') as HTMLFormElement;
+    const out = root.querySelector('[data-range]') as HTMLElement;
+    const money = (n: number) => '$' + (Math.round(n / 5) * 5).toLocaleString('en-US');
+    const calc = () => {
+      const f = form.elements as any;
+      const tags = Math.max(0, Math.min(20, parseInt(f.tags.value, 10) || 0));
+      let sub = R.spot[f.length.value] + R.voice[f.voice.value] + tags * R.tag;
+      if (f.scripting.value === '1') sub += R.scripting;
+      if (f.music.value === '1') sub += R.music;
+      sub *= R.rush[f.rush.value];
+      const range = `${money(sub * (1 - R.spreadPct))} – ${money(sub * (1 + R.spreadPct))}`;
+      out.textContent = range;
+      const opt = (n: string) => (f[n] as HTMLSelectElement).selectedOptions[0].text;
+      return [
+        `Length: ${opt('length')}`,
+        `Script: ${opt('scripting')}`,
+        `Voiceover: ${opt('voice')}`,
+        `Music & sound design: ${opt('music')}`,
+        `Extra tags/versions: ${tags}`,
+        `Turnaround: ${opt('rush')}`,
+        `Estimated range shown: ${range}`,
+      ].join('\n');
+    };
+    calc();
+    // Only attach to the contact form once the visitor has actually used the estimator.
+    const update = () => { (window as any).radioEstimate = calc(); };
+    form.addEventListener('input', update);
+    form.addEventListener('change', update);
+  }
+</script>
