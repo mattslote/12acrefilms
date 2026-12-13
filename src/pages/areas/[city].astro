@@ -55,7 +55,7 @@ const schema = [
     <section style="padding-top:56px;padding-bottom:0">
       <div class="wrap narrow">
         <div style="position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000">
-          <iframe src={a.video.embed} title={a.video.title} loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+          <iframe src={a.video.embed} title={a.video.title} loading="lazy" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
         </div>
         <p class="muted" style="margin-top:12px;font-size:.95em;text-wrap:pretty">{a.video.caption}</p>
       </div>
