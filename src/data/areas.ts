@@ -18,6 +18,12 @@ export interface Area {
   video?: { embed: string; title: string; caption: string };
 }
 
+const cableBridgeVideo: Area['video'] = {
+  embed: 'https://framerate.tv/embed/q84mm9fS?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal',
+  title: 'Drone footage of the Cable Bridge, Tri-Cities',
+  caption: 'Our drone footage of the Cable Bridge over the Columbia River between Pasco and Kennewick.',
+};
+
 export const areas: Area[] = [
   {
     slug: 'spokane', name: 'Spokane', state: 'WA', county: 'Spokane County', pop: 'about 230,000', drive: 'home base', region: 'Spokane area',
@@ -230,11 +236,7 @@ export const areas: Area[] = [
     ],
     nearby: ['kennewick', 'richland', 'pasco', 'walla-walla'],
     localFaq: { q: 'Do you cover Kennewick, Pasco, and Richland together?', a: 'Yes. We work across all three cities and can schedule several shoots across them together.' },
-    video: {
-      embed: 'https://framerate.tv/embed/q84mm9fS?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal',
-      title: 'Drone footage of the Cable Bridge, Tri-Cities',
-      caption: 'Our drone footage of the Cable Bridge over the Columbia River between Pasco and Kennewick.',
-    },
+    video: cableBridgeVideo,
   },
   {
     slug: 'kennewick', name: 'Kennewick', state: 'WA', county: 'Benton County', pop: 'about 83,000', drive: 'about 2 hours 30 minutes', region: 'Tri-Cities',
@@ -250,6 +252,7 @@ export const areas: Area[] = [
     ],
     nearby: ['tri-cities', 'richland', 'pasco', 'walla-walla'],
     localFaq: { q: 'Do you cover the whole Tri-Cities?', a: 'Yes. We work in Kennewick, Pasco, and Richland and can schedule shoots across all three on a single trip.' },
+    video: cableBridgeVideo,
   },
   {
     slug: 'richland', name: 'Richland', state: 'WA', county: 'Benton County', pop: 'about 61,000', drive: 'about 2 hours 30 minutes', region: 'Tri-Cities',
@@ -265,6 +268,7 @@ export const areas: Area[] = [
     ],
     nearby: ['tri-cities', 'kennewick', 'pasco', 'walla-walla'],
     localFaq: { q: 'Have you produced video for government and federal clients?', a: 'Yes. Our clients have included the U.S. FDA, Westat, and the Washington State Department of Health, so we are used to the review and compliance steps.' },
+    video: cableBridgeVideo,
   },
   {
     slug: 'pasco', name: 'Pasco', state: 'WA', county: 'Franklin County', pop: 'about 79,000', drive: 'about 2 hours 30 minutes', region: 'Tri-Cities',
@@ -280,6 +284,7 @@ export const areas: Area[] = [
     ],
     nearby: ['tri-cities', 'kennewick', 'richland', 'walla-walla'],
     localFaq: { q: 'Can you make bilingual videos for Pasco?', a: 'Yes. We can produce English and Spanish versions, with captions, using translators or bilingual talent you choose.' },
+    video: cableBridgeVideo,
   },
   {
     slug: 'walla-walla', name: 'Walla Walla', state: 'WA', county: 'Walla Walla County', pop: 'about 34,000', drive: 'about 3 hours', region: 'Southeast Washington',
