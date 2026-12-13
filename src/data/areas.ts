@@ -15,13 +15,15 @@ export interface Area {
   nearby: string[];
   localFaq: { q: string; a: string };
   // Optional local footage shown under the hero (FrameRate embed URL)
-  video?: { embed: string; title: string; caption: string };
+  video?: { embed: string; title: string; caption: string; poster: string };
 }
 
 const cableBridgeVideo: Area['video'] = {
   embed: 'https://framerate.tv/embed/2297f384-b476-48d0-8500-8b2e69d26dd2?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal',
   title: 'Drone footage of the Cable Bridge, Tri-Cities',
   caption: 'Our drone footage of the Cable Bridge over the Columbia River between Pasco and Kennewick.',
+  // First frame of the video, shown until the background video fades in
+  poster: 'https://image.mux.com/XBFyHzlqDwrmN401dv027nPu1zSedwEQyuSANCJkWfXcE/thumbnail.jpg?time=0&width=1920',
 };
 
 export const areas: Area[] = [
