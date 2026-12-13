@@ -14,6 +14,8 @@ export interface Area {
   uses: [string, string][];
   nearby: string[];
   localFaq: { q: string; a: string };
+  // Optional local footage shown under the hero (FrameRate embed URL)
+  video?: { embed: string; title: string; caption: string };
 }
 
 export const areas: Area[] = [
@@ -228,6 +230,11 @@ export const areas: Area[] = [
     ],
     nearby: ['kennewick', 'richland', 'pasco', 'walla-walla'],
     localFaq: { q: 'Do you cover Kennewick, Pasco, and Richland together?', a: 'Yes. We work across all three cities and can schedule several shoots across them together.' },
+    video: {
+      embed: 'https://framerate.tv/embed/q84mm9fS?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal',
+      title: 'Drone footage of the Cable Bridge, Tri-Cities',
+      caption: 'Our drone footage of the Cable Bridge over the Columbia River between Pasco and Kennewick.',
+    },
   },
   {
     slug: 'kennewick', name: 'Kennewick', state: 'WA', county: 'Benton County', pop: 'about 83,000', drive: 'about 2 hours 30 minutes', region: 'Tri-Cities',
