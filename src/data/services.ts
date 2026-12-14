@@ -128,7 +128,7 @@ export const services: Service[] = [
       { q: 'Do you also record the event?', a: 'Yes. We record the event as part of the live production, and can edit highlights, speaker clips, or a full-length version afterward for social media and your website.' },
       { q: 'What kinds of events do you cover?', a: 'Conferences, speaker series and TEDx-style talks, nonprofit galas and fundraisers, corporate meetings and employee summits, panel discussions, school and university events, concerts and performances, and community events.' },
       { q: 'Do you handle hybrid events with in-person and online audiences?', a: 'Yes. A hybrid event is planned so the people in the room and the people watching online both get a good experience.' },
-      { q: 'Where do you work?', a: "Based in Spokane, WA, we regularly travel to Spokane Valley, Liberty Lake, Coeur d'Alene, Cheney, Pullman and Moscow, the Tri-Cities, Yakima, Missoula, and communities throughout the Inland Northwest." },
+      { q: 'Where do you work?', a: "We regularly work in Spokane, Spokane Valley, Liberty Lake, Coeur d'Alene, Cheney, Pullman and Moscow, the Tri-Cities, Yakima, Missoula, and communities throughout the Inland Northwest." },
       { q: 'What does a livestream company in Spokane do?', a: 'We bring the cameras, audio, switching, and streaming connection to your event, stream it live to your audience, and record it. You focus on your speakers and guests while we handle the technical side.' },
       { q: 'Do you provide camera operators and a live switcher?', a: 'Yes. Multi-camera events include professional camera operators and live switching between angles, plus graphics such as speaker names and sponsor logos if you want them.' },
       { q: 'Can you build a landing page for our live stream?', a: 'Yes. We can create a custom landing page for your event with the live stream embedded, so your audience has a single link to watch. It can include your branding, schedule, and sponsors, and carry the recording afterward.' },
@@ -899,8 +899,8 @@ export const services: Service[] = [
         "a": "Photo scanning is $0.75 per print up to 5x7, $1.25 for larger prints, $2.00 per 35mm slide or negative, and $4.00 per album page, with a $100 minimum order. Video tape, film, and audio transfers are quoted by format and quantity. Tell me what you have, roughly how many, and I will give you a quote."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -953,7 +953,7 @@ export const audiences: Service[] = [
       {
         h2: 'An independent Spokane video production company',
         paras: [
-          '12 Acre Films is an independent, locally owned production company. You work directly with the person who plans and films your project, not an account manager, and you get marketing videos made specifically for your business.',
+          '12 Acre Films is an independent, owner-operated production company. You work directly with the person who plans and films your project, not an account manager, and you get marketing videos made specifically for your business.',
         ],
       },
       {
@@ -968,7 +968,7 @@ export const audiences: Service[] = [
       {
         h2: 'Local, and staying that way',
         paras: [
-          'Based in Spokane, serving the Inland Northwest. Look at the [portfolio](/work), read the [about page](/about), or see the full list of [services](/services). If you are a new company, our [startup video](/for/startups) page may fit you better, and if you run a mission-driven organization, see [video for nonprofits](/for/nonprofits).',
+          'Serving Spokane and the Inland Northwest. Look at the [portfolio](/work), read the [about page](/about), or see the full list of [services](/services). If you are a new company, our [startup video](/for/startups) page may fit you better, and if you run a mission-driven organization, see [video for nonprofits](/for/nonprofits).',
         ],
       },
     ],
@@ -976,7 +976,7 @@ export const audiences: Service[] = [
       { q: 'I have never made a video. Where do I start?', a: 'With a conversation. Tell me about your business and what you want to happen, and I will recommend a simple first video and walk you through the process.' },
       { q: 'How much does a small business video cost?', a: 'It depends on length, locations, and number of videos. Tell me your goals and budget and I will put together a quote that fits.' },
       { q: 'What kinds of videos do small businesses in Spokane use for marketing?', a: 'The most common are a brand or about-us video for your website, customer testimonials, product and service demonstrations, social media content, local commercials, and recruiting videos. A single shoot day can often produce several of them.' },
-      { q: 'Are you an independent video production company?', a: 'Yes. 12 Acre Films is an independent production company based in Spokane, and you work directly with the person filming your project.' },
+      { q: 'Are you an independent video production company?', a: 'Yes. 12 Acre Films is an independent production company, and you work directly with the person filming your project.' },
       { q: 'Do I need a script?', a: 'No. I can help you shape the message, and for scripted videos we can add a teleprompter operator.' },
       { q: 'Can I get video for social media without a huge investment?', a: 'Yes. A single planned shoot day can produce weeks of social content.' },
     ],
@@ -1211,8 +1211,8 @@ export const formats: Service[] = [
         "a": "Video tape transfers are quoted by the format and how many tapes you have. Tell me what you have, roughly how many, and I will give you a quote. Photo, slide, and negative scanning has set per-item prices, listed on the photo scanning page."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1312,8 +1312,8 @@ export const formats: Service[] = [
         "a": "Prints up to 5x7 are $0.75 each, larger prints are $1.25, 35mm slides and negatives are $2.00 each, and album pages are $4.00 each. Photo scanning orders have a $100 minimum. The final price is confirmed once I see what you have."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1402,8 +1402,8 @@ export const formats: Service[] = [
         "a": "35mm slides and negatives are $2.00 each, with a $100 minimum order. Basic color correction is $0.50 each. The final price is confirmed once I see what you have."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA, and serves Spokane Valley and the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1479,8 +1479,8 @@ export const formats: Service[] = [
         "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1556,8 +1556,8 @@ export const formats: Service[] = [
         "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1633,8 +1633,8 @@ export const formats: Service[] = [
         "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
       },
       {
-        "q": "Where are you located?",
-        "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "q": "What area do you serve?",
+        "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1723,8 +1723,8 @@ export const formats: Service[] = [
       "a": "It depends on the format and how much you have. Tell me what you have, roughly how many, and I will give you a quote."
     },
     {
-      "q": "Where are you located?",
-      "a": "12 Acre Films is based in Spokane, WA. Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+      "q": "What area do you serve?",
+      "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
     }
   ],
   "related": [

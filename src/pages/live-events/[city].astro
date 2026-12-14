@@ -18,13 +18,13 @@ const list = (xs: string[]) => xs.length < 3 ? xs.join(' and ') : xs.slice(0, -1
 const nearby = a.nearby.map((s) => areaBySlug[s]).filter(Boolean);
 const nearbyHref = (s: string) => (liveCities.includes(s) ? `/live-events/${s}` : `/areas/${s}`);
 const travel = home
-  ? `We are based in ${a.name}, so planning, venue walkthroughs, and setup are easy to do in person.`
-  : `${a.name} is ${a.drive} from our Spokane base. Send us the date and location and we will plan around the venue.`;
+  ? `Planning, venue walkthroughs, and setup are easy to arrange in person.`
+  : `Send us the date and location and we will plan around the venue.`;
 
 const faqs = [
   { q: `Do you live stream events in ${a.name}?`, a: home
-    ? `Yes. 12 Acre Films is based in ${a.name}. ${liveText}. Send the date, location, and expected audience and we will put together a quote.`
-    : `Yes. ${a.name} is ${a.drive} from our Spokane base. ${liveText}. Send the date, location, and expected audience and we will put together a quote.` },
+    ? `Yes. ${liveText}. Send the date, location, and expected audience and we will put together a quote.`
+    : `Yes. ${liveText}. Send the date, location, and expected audience and we will put together a quote.` },
   { q: `How much does live streaming an event in ${a.name} cost?`, a: 'Multi-camera live streaming starts at $850 for a half day (under 3 hours) with 2 cameras, recording included. Three cameras with a second camera operator is $1,350, and events over 3 hours are priced as a full day at about 1.75 times the half-day price. We confirm the final price once we know the date and location.' },
   { q: 'What quality is the live stream, and where can you stream?', a: 'We stream in 1080p HD to any platform, including YouTube, Facebook, LinkedIn, and Vimeo, to one or several destinations at once, or embed the stream on your own website.' },
   { q: 'Can you build a landing page for our live stream?', a: 'Yes. We can create a custom landing page for your event with the live stream embedded, so your audience has a single link to watch. It can include your branding, schedule, and sponsors, and carry the recording afterward.' },

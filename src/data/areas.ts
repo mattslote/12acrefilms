@@ -29,7 +29,7 @@ const cableBridgeVideo: Area['video'] = {
 export const areas: Area[] = [
   {
     slug: 'spokane', name: 'Spokane', state: 'WA', county: 'Spokane County', pop: 'about 230,000', drive: 'home base', region: 'Spokane area',
-    intro: "Spokane is home. 12 Acre Films has produced video here since 2016 for hospitals, universities, nonprofits, city and state agencies, and local businesses, and we know the venues, the crews, and the light.",
+    intro: "12 Acre Films has produced video in Spokane since 2016 for hospitals, universities, nonprofits, city and state agencies, and local businesses, and we know the venues, the crews, and the light.",
     sectors: ['healthcare', 'higher education', 'nonprofits and the arts', 'manufacturing', 'government and public agencies'],
     places: ['Spokane Convention Center and the First Interstate Center for the Arts', 'Riverfront Park and the Spokane Falls', 'Gonzaga University, Whitworth University, and Spokane Falls Community College', 'The Fox Theater and the INB Performing Arts Center', 'Providence Sacred Heart and MultiCare Deaconess hospital campuses'],
     events: ['Bloomsday', 'Hoopfest', 'Spokane Lilac Festival', 'TEDx Spokane'],
@@ -41,7 +41,7 @@ export const areas: Area[] = [
       ['archival-media-digitization', 'VHS, slide, photo, and film digitizing for Spokane families and organizations'],
     ],
     nearby: ['spokane-valley', 'coeur-d-alene', 'post-falls', 'pullman'],
-    localFaq: { q: 'Are you based in Spokane?', a: 'Yes. 12 Acre Films is based in the Spokane area, so we can usually respond quickly and meet in person.' },
+    localFaq: { q: 'Do you know Spokane venues?', a: 'Yes. We have filmed and streamed at venues across Spokane since 2016, so we can plan lighting, audio, and internet with you.' },
   },
   {
     slug: 'spokane-valley', name: 'Spokane Valley', state: 'WA', county: 'Spokane County', pop: 'about 105,000', drive: 'about 20 minutes', region: 'Spokane area',
