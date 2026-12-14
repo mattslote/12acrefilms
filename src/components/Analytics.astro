@@ -1,34 +1,54 @@
 ---
 import site from '../data/site.json';
-const ga = (site as any).ga4Id as string | undefined;
-const px = (site as any).metaPixelId as string | undefined;
+const ga = ((site as any).ga4Id as string | undefined) || '';
+const px = ((site as any).metaPixelId as string | undefined) || '';
 ---
-{ga && (<>
-  <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>
-  <script is:inline define:vars={{ ga }}>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', ga);
-  </script>
-</>)}
-{px && (
-  <script is:inline define:vars={{ px }}>
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', px);
-    fbq('track', 'PageView');
-  </script>
-)}
 {(ga || px) && (
-  <script is:inline>
-    window.track12 = function (name, params) {
-      try { if (window.gtag) gtag('event', name, params || {}); } catch (e) {}
-      try { if (window.fbq) fbq('track', name === 'generate_lead' ? 'Lead' : 'Contact', params || {}); } catch (e) {}
-    };
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
-      if (!a) return;
-      window.track12(a.href.indexOf('tel:') === 0 ? 'click_phone' : 'click_email', { link_url: a.href });
-    });
+  <script is:inline define:vars={{ ga, px }}>
+    // Owner opt-out: visit any page with ?notrack=1 once per browser to stop analytics there; ?notrack=0 turns it back on.
+    (function () {
+      var KEY = 'notrack-12af', off = false;
+      try {
+        var q = new URLSearchParams(location.search).get('notrack');
+        if (q === '1') localStorage.setItem(KEY, '1');
+        if (q === '0') localStorage.removeItem(KEY);
+        off = localStorage.getItem(KEY) === '1';
+        if (q === '1' || q === '0') {
+          var u = new URL(location.href); u.searchParams.delete('notrack');
+          history.replaceState(null, '', u.pathname + u.search + u.hash);
+          var note = document.createElement('div');
+          note.textContent = off ? 'Analytics off for this browser' : 'Analytics back on for this browser';
+          note.style.cssText = 'position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:9999;background:#111;color:#fff;padding:10px 16px;border-radius:8px;font:14px/1.3 system-ui,sans-serif';
+          document.addEventListener('DOMContentLoaded', function () { document.body.appendChild(note); setTimeout(function () { note.remove(); }, 4000); });
+        }
+      } catch (e) {}
+
+      window.track12 = function () {};
+      if (off) return;
+
+      if (ga) {
+        var s = document.createElement('script'); s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', ga);
+      }
+      if (px) {
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', px);
+        fbq('track', 'PageView');
+      }
+      window.track12 = function (name, params) {
+        try { if (window.gtag) gtag('event', name, params || {}); } catch (e) {}
+        try { if (window.fbq) fbq('track', name === 'generate_lead' ? 'Lead' : 'Contact', params || {}); } catch (e) {}
+      };
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+        if (!a) return;
+        window.track12(a.href.indexOf('tel:') === 0 ? 'click_phone' : 'click_email', { link_url: a.href });
+      });
+    })();
   </script>
 )}
