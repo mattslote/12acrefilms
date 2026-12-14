@@ -25,7 +25,7 @@ export const services: Service[] = [
     h1: 'Spokane live streaming & multi-camera event video production',
     metaTitle: 'Spokane Live Streaming Company | From $850',
     description: 'Spokane livestream company: multi-camera live switching, 1080p streaming to any platform or custom event page, plus a recording. From $850.',
-    lead: "Your event, on screen for everyone who couldn't be in the room. 12 Acre Films is a Spokane livestream company providing multi-camera live streaming, live switching, event coverage, and recording for businesses, nonprofits, schools, and organizations in Spokane, Spokane Valley, and across the Inland Northwest.",
+    lead: "Your event, on screen for everyone who couldn't be in the room. 12 Acre Films provides multi-camera live streaming, live switching, event coverage, and recording for businesses, nonprofits, schools, and organizations in Spokane, Spokane Valley, and across the Inland Northwest.",
     cta: 'Get a live event quote',
     sections: [
       {
@@ -45,7 +45,7 @@ export const services: Service[] = [
       {
         h2: 'Event coverage in Spokane and Spokane Valley',
         paras: [
-          'As a Spokane livestream company, we cover conferences, galas, school and graduation ceremonies, panels, town halls, concerts, church services, webinars, and hybrid events in Spokane, Spokane Valley, and throughout the Inland Northwest. Tell us the date and venue and we will plan the coverage around it.',
+          'We cover conferences, galas, school and graduation ceremonies, panels, town halls, concerts, church services, webinars, and hybrid events in Spokane, Spokane Valley, and throughout the Inland Northwest. Tell us the date and venue and we will plan the coverage around it.',
         ],
       },
       {
