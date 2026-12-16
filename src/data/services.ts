@@ -330,7 +330,7 @@ export const services: Service[] = [
       {
         h2: 'Clients we have worked with',
         paras: [
-          'Our clients include the Washington State Department of Health, the U.S. FDA, Westat, Spokane Parks & Recreation, Spokane Arts, Healing Lodge of the Seven Nations, St. George\'s School, Eastern Washington University, and Community Colleges of Spokane. See more in the [portfolio](/work).',
+          'Our clients include the Washington State Department of Health, the U.S. FDA, Spokane Parks & Recreation, Spokane Arts, Healing Lodge of the Seven Nations, St. George\'s School, Eastern Washington University, and Community Colleges of Spokane. See more in the [portfolio](/work).',
         ],
       },
       {
@@ -1127,7 +1127,7 @@ export const audiences: Service[] = [
       {
         h2: 'Experience with institutional clients',
         paras: [
-          'Our client list includes the Washington State Department of Health, the U.S. FDA, Westat, Eastern Washington University, and Community Colleges of Spokane. Projects with public agencies and large organizations come with schedules, approvals, and accessibility needs, and we plan for them.',
+          'Our client list includes the Washington State Department of Health, the U.S. FDA, Eastern Washington University, and Community Colleges of Spokane. Projects with public agencies and large organizations come with schedules, approvals, and accessibility needs, and we plan for them.',
           'See the [portfolio](/work), read the [about page](/about), or browse every [service](/services). Smaller companies may prefer our page on [video for small businesses](/for/small-business).',
         ],
       },

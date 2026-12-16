@@ -269,7 +269,7 @@ export const areas: Area[] = [
       ['live-events', 'Streaming for symposiums, training, and public meetings'],
     ],
     nearby: ['tri-cities', 'kennewick', 'pasco', 'walla-walla'],
-    localFaq: { q: 'Have you produced video for government and federal clients?', a: 'Yes. Our clients have included the U.S. FDA, Westat, and the Washington State Department of Health, so we are used to the review and compliance steps.' },
+    localFaq: { q: 'Have you produced video for government and federal clients?', a: 'Yes. Our clients have included the U.S. FDA and the Washington State Department of Health, so we are used to the review and compliance steps.' },
     video: cableBridgeVideo,
   },
   {
