@@ -11,6 +11,15 @@ import ContactForm from './ContactForm.astro';
   const modal = document.getElementById('contact-modal') as HTMLDialogElement | null;
   const w = window as any;
 
+  // Remember the first page and outside referrer of this visit, so inquiries say how people found the site.
+  try {
+    if (!sessionStorage.getItem('12af_landing')) {
+      sessionStorage.setItem('12af_landing', location.pathname);
+      const ref = document.referrer;
+      sessionStorage.setItem('12af_ref', ref && !ref.includes(location.hostname) ? ref : '');
+    }
+  } catch {}
+
   // Open the popup instead of navigating to /contact
   const onContactPage = location.pathname.replace(/\/$/, '') === '/contact';
   function open(e?: Event) {
@@ -38,6 +47,13 @@ import ContactForm from './ContactForm.astro';
       const data: Record<string, any> = Object.fromEntries(new FormData(form));
       // Radio estimator (if the visitor used it) rides along in the email, not in the message box.
       if (w.radioEstimate) data.estimate = w.radioEstimate;
+      // Which page the inquiry was sent from (e.g. a city or service page).
+      data.pageTitle = document.title.replace(/\s*\|\s*12 Acre Films\s*$/, '');
+      data.pagePath = location.pathname;
+      try {
+        data.landingPath = sessionStorage.getItem('12af_landing') || '';
+        data.referrer = sessionStorage.getItem('12af_ref') || '';
+      } catch {}
       btn.disabled = true; btn.textContent = 'Sending…';
       try {
         const res = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) });

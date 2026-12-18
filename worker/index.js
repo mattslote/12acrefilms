@@ -29,12 +29,23 @@ async function handleContact(request, env) {
   const timeline = clean(data.timeline, 120);
   const message = clean(data.message, 5000);
   const estimate = clean(data.estimate, 500);
+  const path = (v) => { const p = clean(v, 300); return p.startsWith('/') ? p : ''; };
+  const pageTitle = clean(data.pageTitle, 160).replace(/[\r\n]/g, ' ');
+  const pagePath = path(data.pagePath);
+  const landingPath = path(data.landingPath);
+  const ref = clean(data.referrer, 300);
+  const referrer = /^https?:\/\//.test(ref) ? ref : '';
+  const siteUrl = (p) => `https://www.12acrefilms.com${p}`;
 
   if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message) {
     return json({ error: 'Please include your name, a valid email, and a message.' }, 400);
   }
 
   const lines = [
+    ...(pagePath ? [`Sent from: ${pageTitle || pagePath} (${siteUrl(pagePath)})`] : []),
+    ...(landingPath && landingPath !== pagePath ? [`First page this visit: ${siteUrl(landingPath)}`] : []),
+    ...(referrer ? [`Came from: ${referrer}`] : []),
+    ...(pagePath || referrer ? [''] : []),
     `Name: ${name}`,
     `Email: ${email}`,
     ...(phone ? [`Phone: ${phone}`] : []),
@@ -51,7 +62,7 @@ async function handleContact(request, env) {
   msg.setSender({ name: '12 Acre Films Website', addr: env.FROM_ADDRESS });
   msg.setRecipient(env.TO_ADDRESS);
   msg.setHeader('Reply-To', new Mailbox({ name: name.replace(/[<>"\r\n]/g, ''), addr: email }));
-  msg.setSubject(`New inquiry from ${name.replace(/[\r\n]/g, ' ')}${projectType ? ` — ${projectType}` : ''}`);
+  msg.setSubject(`New inquiry from ${name.replace(/[\r\n]/g, ' ')}${projectType ? ` — ${projectType}` : ''}${pageTitle ? ` [${pageTitle}]` : ''}`);
   msg.addMessage({ contentType: 'text/plain', data: lines.join('\n') });
 
   try {
