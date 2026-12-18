@@ -215,3 +215,15 @@ dialog#contact-modal h2 { margin-top: 22px; }
 .card.peek:hover h3, .card.peek:focus-visible h3 { color: var(--accent); }
 @media (hover: none) { .card.peek .peek-more { grid-template-rows: 1fr; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .card.peek, .card.peek .peek-more { transition: none; } }
+/* service page photo */
+.service-photo { margin: 0; }
+/* photo floats beside the section text; text wraps past it and continues full width */
+.media-split { display: flow-root; }
+.media-split .service-photo { width: calc(50% - 14px); margin-bottom: 16px; }
+.media-split.photo-left .service-photo { float: left; margin-right: 44px; }
+.media-split.photo-right .service-photo { float: right; margin-left: 28px; }
+.media-split .split-text > :first-child { margin-top: 0; }
+.media-split .split-text li { overflow-wrap: break-word; }
+@media (max-width: 640px) { .media-split .service-photo { float: none; width: 100%; margin: 0 0 20px; } }
+.service-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.service-photo figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted); }

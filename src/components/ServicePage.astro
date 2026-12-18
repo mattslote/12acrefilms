@@ -40,7 +40,7 @@ const schema = [
   },
 ];
 ---
-<Base title={s.metaTitle} description={s.description} schema={schema}>
+<Base title={s.metaTitle} description={s.description} image={s.images?.[0]?.src} imageAlt={s.images?.[0]?.alt} schema={schema}>
   <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: parent.label, href: parent.href }, { label: s.name }]} />
 
   <section class="hero" style="padding-top:70px">
@@ -64,8 +64,20 @@ const schema = [
       {s.sections.map((sec, i) => (
         <div style={i > 0 ? 'margin-top:48px' : ''}>
           <h2>{sec.h2}</h2>
-          {sec.paras?.map((p) => <p set:html={inline(p)} />)}
-          {sec.bullets && <ul>{sec.bullets.map((b) => <li set:html={inline(b)} />)}</ul>}
+          {s.images?.filter((img) => img.after === i).map((img) => (
+            <div class={`media-split photo-${img.side ?? 'left'}`}>
+              <figure class="service-photo">
+                <img src={img.src} alt={img.alt} width={img.width} height={img.height} loading="lazy" decoding="async" />
+                {img.caption && <figcaption>{img.caption}</figcaption>}
+              </figure>
+              <div class="split-text">
+                {sec.paras?.map((p) => <p set:html={inline(p)} />)}
+                {sec.bullets && <ul>{sec.bullets.map((b) => <li set:html={inline(b)} />)}</ul>}
+              </div>
+            </div>
+          ))}
+          {!s.images?.some((img) => img.after === i) && sec.paras?.map((p) => <p set:html={inline(p)} />)}
+          {!s.images?.some((img) => img.after === i) && sec.bullets && <ul>{sec.bullets.map((b) => <li set:html={inline(b)} />)}</ul>}
         </div>
       ))}
 

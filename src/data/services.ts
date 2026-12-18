@@ -14,6 +14,8 @@ export interface Service {
   related: string[];
   gentle?: boolean;
   estimator?: 'radio';
+  /** Photos shown in the body, each after sections[after]; the first is also the social share image. */
+  images?: { src: string; alt: string; caption?: string; after: number; side?: 'left' | 'right'; width: number; height: number }[];
 }
 
 export const services: Service[] = [
@@ -222,6 +224,26 @@ export const services: Service[] = [
     description: 'Teleprompter operator in Spokane, WA with a 17-inch two-way mirror prompter and presidential prompter experience, for corporate video, speeches and live events.',
     lead: "A teleprompter is only as good as the person running it. A skilled operator follows your speaker at their pace, makes script changes on the fly, and keeps the shoot moving, so your talent can sound natural and confident. I bring a 17-inch two-way mirror prompter, and I have operated presidential prompters for speeches and events.",
     cta: 'Book a teleprompter operator',
+    images: [
+      {
+        src: '/img/sq/img-2540-e80c7ff6.webp',
+        alt: 'Two-way mirror teleprompter mounted on a cinema camera, with softbox lights, a shotgun mic and a field audio recorder, set up for a corporate presentation shoot',
+        caption: 'A two-way mirror prompter on camera for a corporate presentation shoot.',
+        after: 1,
+        side: 'left',
+        width: 2000,
+        height: 1500,
+      },
+      {
+        src: '/img/presidential-prompter-davenport-spokane.webp',
+        alt: 'Presidential teleprompter glass on a stand showing a speech script, set up in a ballroom at the Historic Davenport Hotel in Spokane',
+        caption: 'A presidential prompter set for a speaker at the Historic Davenport Hotel in Spokane.',
+        after: 2,
+        side: 'right',
+        width: 1512,
+        height: 1134,
+      },
+    ],
     sections: [
       {
         h2: 'Why hire a teleprompter operator',
