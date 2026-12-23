@@ -322,7 +322,7 @@ export const services: Service[] = [
   {
     slug: 'corporate-video-production',
     name: 'Commercial & Corporate Video Production',
-    short: 'Brand, marketing, training and explainer video for Spokane businesses.',
+    short: 'Brand, marketing, training and explainer video for Pacific Northwest businesses.',
     eyebrow: 'Commercial video · Corporate video · Brand video',
     h1: 'Commercial & corporate video production in Spokane',
     metaTitle: 'Commercial & Corporate Video in Spokane, WA',
