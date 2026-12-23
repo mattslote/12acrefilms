@@ -137,7 +137,8 @@ textarea { min-height: 150px; resize: vertical; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { color: var(--text); }
-.site-footer .links { display: flex; gap: 18px; }
+.site-footer .links { display: flex; gap: 8px 18px; flex-wrap: wrap; }
+@media (max-width: 480px) { .site-footer .links { max-width: 270px; } }
 
 /* logo strip */
 .clients { display: flex; flex-wrap: wrap; gap: 10px 26px; color: var(--muted); font-family: var(--serif); font-size: 1.1rem; }
