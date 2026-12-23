@@ -355,6 +355,13 @@ export const areas: Area[] = [
     scale: 'A Seattle conference can mean a general session, breakout rooms, and a list of speakers and customers who are only in the same building for two days. We can stream the main stage and film testimonials down the hall on the same booking.',
     nearby: ['bellevue', 'tacoma', 'everett', 'olympia'],
     localFaq: { q: 'Can you film customer testimonials during a Seattle conference?', a: 'Yes. A conference is one of the best times to do it, because your customers are already there. We set up an interview space near the event, schedule short sessions, and edit each one into its own video.' },
+    video: {
+      // background=1 forces silent autoplay loop with no player controls
+      embed: 'https://framerate.tv/embed/f830498f-707d-45e7-a0bf-8e8bf26db6c0?background=1',
+      title: 'Aerial video of downtown Seattle and Interstate 5',
+      caption: 'Aerial video of downtown Seattle and Interstate 5.',
+      poster: 'https://image.mux.com/BhK01fwNLBcUzVdzbOli00wmgrFmV9fVs6yjwFpJ9tS2g/thumbnail.jpg?time=0&width=1920',
+    },
   },
   {
     slug: 'bellevue', name: 'Bellevue', state: 'WA', county: 'King County', pop: 'about 155,000', region: 'Western Washington', major: true,
@@ -371,6 +378,13 @@ export const areas: Area[] = [
     scale: 'Many Eastside projects are internal: an all-hands with remote offices watching, a leadership message, or a set of employee stories for recruiting. We plan those around your calendar, your brand guidelines, and your review process.',
     nearby: ['seattle', 'everett', 'tacoma'],
     localFaq: { q: 'Can you stream a private all-hands or sales kickoff in Bellevue?', a: 'Yes. We can send the stream to a private or password-protected page or to the meeting platform your company already uses, and hand over a recording for people who missed it.' },
+    video: {
+      // background=1 forces silent autoplay loop with no player controls
+      embed: 'https://framerate.tv/embed/23acc1ea-5e86-4538-8339-28ece80d5e5f?background=1',
+      title: 'Aerial video of downtown Bellevue and Lake Washington',
+      caption: 'Aerial video of downtown Bellevue and Lake Washington.',
+      poster: 'https://image.mux.com/qZ6UKw7GgAxFqlxh1LtHhBuW8aqZxLr1LatVGGqKTT8/thumbnail.jpg?time=0&width=1920',
+    },
   },
   {
     slug: 'tacoma', name: 'Tacoma', state: 'WA', county: 'Pierce County', pop: 'about 228,000', region: 'Western Washington', major: true,
@@ -388,6 +402,13 @@ export const areas: Area[] = [
     scale: 'Industrial and healthcare shoots come with badges, safety gear, privacy rules, and people who still have a job to do. We sort out access and releases ahead of time and keep the crew footprint sensible once we are on site.',
     nearby: ['seattle', 'olympia', 'bellevue'],
     localFaq: { q: 'Can you film at an industrial or port facility in Tacoma?', a: 'Yes. Send us your site rules ahead of time and we will plan around safety gear, escorts, restricted areas, and shift schedules.' },
+    video: {
+      // background=1 forces silent autoplay loop with no player controls
+      embed: 'https://framerate.tv/embed/f12750d0-7f2c-4d58-976b-e6be39c6eef3?background=1',
+      title: 'Aerial video of downtown Tacoma and the Foss Waterway',
+      caption: 'Aerial video of downtown Tacoma and the Foss Waterway.',
+      poster: 'https://image.mux.com/pNqBeNwmPkQfGL01BKDS8bfHWWeK9tGgrUa01ZZjiIOgw/thumbnail.jpg?time=0&width=1920',
+    },
   },
   {
     slug: 'everett', name: 'Everett', state: 'WA', county: 'Snohomish County', pop: 'about 112,000', region: 'Western Washington', major: true,
@@ -472,6 +493,13 @@ export const areas: Area[] = [
     scale: 'Portland audiences can spot a script from a mile away. For testimonials and brand work we lean on our documentary background: real conversations, natural settings, and an edit that sounds like the person talking.',
     nearby: ['vancouver', 'salem', 'eugene'],
     localFaq: { q: 'Do you work with agencies on Portland commercial projects?', a: 'Yes. We can take a project from concept to final delivery, or step in as the production team for an agency that already has the creative and the client.' },
+    video: {
+      // background=1 forces silent autoplay loop with no player controls
+      embed: 'https://framerate.tv/embed/9e9f93b7-623b-479b-ac57-9df3bb6488c4?background=1',
+      title: 'Aerial video of downtown Portland and the waterfront',
+      caption: 'Aerial video of downtown Portland and the waterfront.',
+      poster: 'https://image.mux.com/bZlTBNIm01xuCDtUR9jNaRrnS71F2ifou1Y3bvJR02025A/thumbnail.jpg?time=0&width=1920',
+    },
   },
   {
     slug: 'salem', name: 'Salem', state: 'OR', county: 'Marion and Polk Counties', pop: 'about 180,000', region: 'Oregon', major: true,

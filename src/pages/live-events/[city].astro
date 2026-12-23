@@ -46,11 +46,20 @@ const schema = [
     { '@type': 'ListItem', position: 3, name: a.name, item: url },
   ] },
 ];
+// Larger cities show their aerial video here too
+const video = a.major ? a.video : undefined;
 ---
-<Base title={title} description={description} schema={schema}>
+<Base title={title} description={description} schema={schema} image={video?.poster}>
   <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: 'Live Stream & Live Event Production', href: '/live-events' }, { label: a.name }]} />
 
-  <section class="hero" style="padding-top:70px">
+  {video && <link slot="head" rel="preconnect" href="https://framerate.tv" />}
+  {video && <link slot="head" rel="preload" as="image" href={video.poster} fetchpriority="high" />}
+  <section class={video ? 'hero has-video' : 'hero'} style={video ? `padding-top:70px;--hero-img:url('${video.poster}')` : 'padding-top:70px'}>
+    {video && (
+      <div class="hero-bg" aria-hidden="true">
+        <iframe id="hero-bg-video" src={`${video.embed}&autoplay=1&muted=1&loop=1&controls=0`} title={video.title} allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
+      </div>
+    )}
     <div class="wrap">
       <p class="eyebrow">Live streaming · {a.region} · {a.county}, {a.state}</p>
       <h1>Live streaming &amp; multi-camera event coverage in {a.name},{'\u00a0'}{a.state}</h1>
@@ -126,6 +135,19 @@ const schema = [
       <p><a class="btn" href="/contact">Get a live stream quote</a></p>
     </div>
   </section>
+  {video && (
+    <script is:inline>
+      // Keep the still visible until the player has loaded and started, then fade the video in.
+      (function () {
+        var f = document.getElementById('hero-bg-video');
+        if (!f) return;
+        var done = false;
+        var show = function () { if (done) return; done = true; setTimeout(function () { f.classList.add('ready'); }, 1800); };
+        f.addEventListener('load', show, { once: true });
+        setTimeout(show, 6000);
+      })();
+    </script>
+  )}
 </Base>
 
 <style is:global>
