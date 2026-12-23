@@ -1,10 +1,10 @@
 export interface Area {
   slug: string;
   name: string;
-  state: 'WA' | 'ID' | 'MT';
+  state: 'WA' | 'ID' | 'MT' | 'OR';
   county: string;
   pop: string;
-  drive: string;
+  drive?: string;
   region: string;
   intro: string;
   sectors: string[];
@@ -14,6 +14,11 @@ export interface Area {
   uses: [string, string][];
   nearby: string[];
   localFaq: { q: string; a: string };
+  // Larger markets: page leads with events, testimonials and corporate work, and live
+  // stream pricing is quoted per project instead of listing the package prices.
+  major?: boolean;
+  // City-specific paragraph for the "Bigger productions" section (major cities only)
+  scale?: string;
   // Optional local footage shown under the hero (FrameRate embed URL)
   video?: { embed: string; title: string; caption: string; poster: string };
 }
@@ -332,6 +337,208 @@ export const areas: Area[] = [
     ],
     nearby: ['kalispell', 'coeur-d-alene', 'spokane'],
     localFaq: { q: 'Do you make documentaries as well as commercial video?', a: 'Yes. Documentary storytelling is the foundation of our work. See our documentary page for the films we have made.' },
+  },
+  // ---- Larger Washington and Oregon markets (major: true) ----
+  {
+    slug: 'seattle', name: 'Seattle', state: 'WA', county: 'King County', pop: 'about 785,000', region: 'Western Washington', major: true,
+    intro: "Conference streams, customer testimonials, and commercial and corporate video for Seattle companies, agencies, and nonprofits, from a single keynote to a multi-day production.",
+    sectors: ['technology and cloud computing', 'global health and life sciences', 'retail and consumer brands', 'maritime and aerospace', 'nonprofits and foundations'],
+    places: ['Seattle Convention Center, in both the Arch and Summit buildings', 'Benaroya Hall and McCaw Hall', 'Climate Pledge Arena and Seattle Center', 'University of Washington', 'South Lake Union offices and research campuses'],
+    events: ['Seafair', 'Emerald City Comic Con', 'PAX West', 'the Seattle International Film Festival'],
+    uses: [
+      ['live-events', 'Multi-camera streaming and recording for conferences, product launches, galas, and hybrid meetings'],
+      ['interview-testimonial-video', 'Customer stories and case studies for software, health, and professional services companies'],
+      ['corporate-video-production', 'Brand, recruiting, and executive video for headquarters and regional teams'],
+      ['tv-commercial-production', 'Broadcast, streaming, and online spots for consumer brands'],
+      ['teleprompter-operator', 'Teleprompter operation for keynotes and executive messages'],
+    ],
+    scale: 'A Seattle conference can mean a general session, breakout rooms, and a list of speakers and customers who are only in the same building for two days. We can stream the main stage and film testimonials down the hall on the same booking.',
+    nearby: ['bellevue', 'tacoma', 'everett', 'olympia'],
+    localFaq: { q: 'Can you film customer testimonials during a Seattle conference?', a: 'Yes. A conference is one of the best times to do it, because your customers are already there. We set up an interview space near the event, schedule short sessions, and edit each one into its own video.' },
+  },
+  {
+    slug: 'bellevue', name: 'Bellevue', state: 'WA', county: 'King County', pop: 'about 155,000', region: 'Western Washington', major: true,
+    intro: "Corporate video, testimonials, and live event production for Bellevue and Eastside companies that need polished work and a straightforward process.",
+    sectors: ['software and technology', 'wireless and telecommunications', 'gaming and interactive media', 'finance and professional services', 'retail and real estate'],
+    places: ['Meydenbauer Center and its theatre', 'Downtown Bellevue hotels and office towers', 'Bellevue Downtown Park', 'Bellevue College', 'Corporate campuses in nearby Redmond and Kirkland'],
+    events: ['Bellevue Arts Fair Weekend', 'Snowflake Lane', 'the Bellevue Jazz & Blues Music Series'],
+    uses: [
+      ['corporate-video-production', 'Company overviews, recruiting, training, and product explainers for Eastside teams'],
+      ['interview-testimonial-video', 'Client and employee interviews filmed at your office'],
+      ['live-events', 'Streaming for all-hands meetings, sales kickoffs, and conferences at hotels and Meydenbauer Center'],
+      ['teleprompter-operator', 'Teleprompter operation for leadership updates and investor messages'],
+    ],
+    scale: 'Many Eastside projects are internal: an all-hands with remote offices watching, a leadership message, or a set of employee stories for recruiting. We plan those around your calendar, your brand guidelines, and your review process.',
+    nearby: ['seattle', 'everett', 'tacoma'],
+    localFaq: { q: 'Can you stream a private all-hands or sales kickoff in Bellevue?', a: 'Yes. We can send the stream to a private or password-protected page or to the meeting platform your company already uses, and hand over a recording for people who missed it.' },
+  },
+  {
+    slug: 'tacoma', name: 'Tacoma', state: 'WA', county: 'Pierce County', pop: 'about 228,000', region: 'Western Washington', major: true,
+    intro: "Event coverage, commercials, testimonials, and corporate video for Tacoma businesses, healthcare systems, schools, and public agencies.",
+    sectors: ['port, trade, and logistics', 'healthcare', 'military and defense', 'higher education', 'manufacturing'],
+    places: ['Greater Tacoma Convention Center', 'Tacoma Dome', 'Pantages Theater and the downtown theater district', 'University of Washington Tacoma and the Museum District', 'The Port of Tacoma'],
+    events: ['the Washington State Fair in nearby Puyallup', 'state high school tournaments at the Tacoma Dome', "the city's Dr. Martin Luther King, Jr. Celebration"],
+    uses: [
+      ['live-events', 'Streaming and multi-camera recording for conventions, award ceremonies, and graduations'],
+      ['corporate-video-production', 'Safety, training, and recruiting video for logistics, port, and industrial employers'],
+      ['interview-testimonial-video', 'Patient, customer, and employee stories told in their own words'],
+      ['tv-commercial-production', 'TV and streaming commercials for South Sound brands'],
+      ['nonprofit-fundraising-video', 'Gala and campaign films for Pierce County nonprofits'],
+    ],
+    scale: 'Industrial and healthcare shoots come with badges, safety gear, privacy rules, and people who still have a job to do. We sort out access and releases ahead of time and keep the crew footprint sensible once we are on site.',
+    nearby: ['seattle', 'olympia', 'bellevue'],
+    localFaq: { q: 'Can you film at an industrial or port facility in Tacoma?', a: 'Yes. Send us your site rules ahead of time and we will plan around safety gear, escorts, restricted areas, and shift schedules.' },
+  },
+  {
+    slug: 'everett', name: 'Everett', state: 'WA', county: 'Snohomish County', pop: 'about 112,000', region: 'Western Washington', major: true,
+    intro: "Corporate, recruiting, and event video for Everett's aerospace, manufacturing, healthcare, and public sector organizations.",
+    sectors: ['aerospace', 'advanced manufacturing', 'healthcare', 'the U.S. Navy and defense', 'education'],
+    places: ['Angel of the Winds Arena and its conference center', 'Paine Field and the surrounding aerospace campuses', 'Naval Station Everett and the waterfront', 'Everett Community College', 'The Historic Everett Theatre'],
+    events: ['Everett Silvertips home games', 'Sorticulture', 'high school graduations at the arena'],
+    uses: [
+      ['corporate-video-production', 'Process, training, and recruiting video for aerospace suppliers and manufacturers'],
+      ['live-events', 'Streaming for conferences, graduations, and company meetings'],
+      ['interview-testimonial-video', 'Employee and customer interviews filmed on the shop floor or in the office'],
+      ['aerial-drone-video', 'Licensed and insured aerial video, with airspace checked before every flight'],
+    ],
+    scale: 'Manufacturing video works best when it shows real people doing real work. We walk the process with you first, then shoot around production so the line keeps moving.',
+    nearby: ['seattle', 'bellevue', 'bellingham'],
+    localFaq: { q: 'Can you make recruiting videos for a manufacturer in Everett?', a: 'Yes. We interview the people who do the job, film the work itself, and cut a main video along with shorter clips for job postings and social media.' },
+  },
+  {
+    slug: 'olympia', name: 'Olympia', state: 'WA', county: 'Thurston County', pop: 'about 56,000', region: 'Western Washington', major: true,
+    intro: "Video and live streaming for state agencies, associations, nonprofits, and businesses in Washington's capital. Our clients have included the Washington State Department of Health.",
+    sectors: ['state government', 'associations and advocacy groups', 'healthcare', 'higher education', 'nonprofits'],
+    places: ['The Washington State Capitol Campus', 'The Washington Center for the Performing Arts', 'DoubleTree by Hilton Olympia', 'The Evergreen State College', "Saint Martin's University in nearby Lacey"],
+    events: ['the state legislative session', 'Capital Lakefair', 'Olympia Harbor Days'],
+    uses: [
+      ['live-events', 'Streaming for public meetings, conferences, press events, and association gatherings'],
+      ['corporate-video-production', 'Public information, training, and explainer video for agencies and associations'],
+      ['interview-testimonial-video', 'Stories from the people a program serves, for reports, hearings, and campaigns'],
+      ['teleprompter-operator', 'Teleprompter operation for officials, directors, and speakers'],
+      ['nonprofit-fundraising-video', 'Advocacy and fundraising films for statewide nonprofits'],
+    ],
+    scale: 'Public sector work runs on scopes, approvals, captions, and deadlines that do not move. We are used to written scopes, several rounds of reviewers, and accessible deliverables.',
+    nearby: ['tacoma', 'seattle', 'vancouver'],
+    localFaq: { q: 'Have you worked with Washington state agencies?', a: 'Yes. We have produced video for the Washington State Department of Health, and our federal work includes the U.S. FDA. We are comfortable with agency review, captioning, and procurement steps.' },
+  },
+  {
+    slug: 'bellingham', name: 'Bellingham', state: 'WA', county: 'Whatcom County', pop: 'about 95,000', region: 'Western Washington', major: true,
+    intro: "Event, brand, and testimonial video for Bellingham companies, Western Washington University groups, and Whatcom County organizations.",
+    sectors: ['higher education', 'healthcare', 'outdoor recreation brands', 'marine trades and manufacturing', 'food and craft beverage'],
+    places: ['Mount Baker Theatre', 'Western Washington University', 'Hotel Bellwether and the waterfront', 'PeaceHealth St. Joseph Medical Center', 'Historic Fairhaven'],
+    events: ['Ski to Sea', 'the Historic Fairhaven Festival', 'the Holiday Festival of the Arts'],
+    uses: [
+      ['live-events', 'Streaming for lectures, performances, conferences, and fundraisers'],
+      ['tv-commercial-production', 'Commercials and brand films for outdoor, food, and beverage companies'],
+      ['interview-testimonial-video', 'Customer, donor, and alumni stories'],
+      ['corporate-video-production', 'Recruiting and product video for manufacturers and employers'],
+      ['aerial-drone-video', 'Licensed and insured aerial video of the bay, the waterfront, and the foothills'],
+    ],
+    scale: 'For outdoor and product brands, one well-planned shoot can cover a main brand film, product footage, and a season of short clips. We build the shot list around everywhere the footage needs to go.',
+    nearby: ['everett', 'seattle'],
+    localFaq: { q: 'Can you film an outdoor event or race in Bellingham?', a: 'Yes. We can cover a course or festival with several cameras, add drone video where it is allowed, and edit a recap for sponsors and next year\'s promotion.' },
+  },
+  {
+    slug: 'vancouver', name: 'Vancouver', state: 'WA', county: 'Clark County', pop: 'about 199,000', region: 'Western Washington', major: true,
+    intro: "Corporate, commercial, and live event video for Vancouver, Washington, where a growing business community sits just across the Columbia River from Portland.",
+    sectors: ['technology and electronics', 'healthcare', 'construction and real estate', 'manufacturing', 'education'],
+    places: ['Hilton Vancouver Washington and its convention center', 'The Waterfront Vancouver', 'Fort Vancouver National Historic Site', 'Clark College and WSU Vancouver', 'Cascades Amphitheater in nearby Ridgefield'],
+    events: ['the Clark County Fair', 'downtown and waterfront festivals', 'college commencements'],
+    uses: [
+      ['live-events', 'Streaming for conferences, galas, and business events at the convention center and local hotels'],
+      ['corporate-video-production', 'Company, recruiting, and training video for Clark County employers'],
+      ['interview-testimonial-video', 'Client testimonials for builders, clinics, and professional services'],
+      ['tv-commercial-production', 'Commercials for the Portland and Vancouver TV market'],
+      ['aerial-drone-video', 'Licensed and insured drone video for developments and construction progress'],
+    ],
+    scale: 'Growing companies often need everything at once: a website video, testimonials, and recruiting clips. We can plan them as one production, so you schedule your team once and leave with a full set.',
+    nearby: ['portland', 'olympia', 'salem'],
+    localFaq: { q: 'Is this Vancouver, Washington or Vancouver, B.C.?', a: 'This page is for Vancouver, Washington, in Clark County. We also work on the Oregon side of the river. See our Portland page for more.' },
+  },
+  {
+    slug: 'portland', name: 'Portland', state: 'OR', county: 'Multnomah County', pop: 'about 635,000', region: 'Oregon', major: true,
+    intro: "Live events, brand commercials, testimonials, and corporate video for Portland companies, agencies, and nonprofits, with a documentary eye for real people and real stories.",
+    sectors: ['athletic and outdoor brands', 'technology and semiconductors', 'healthcare and research', 'food and beverage', 'creative agencies and design'],
+    places: ['Oregon Convention Center', 'Moda Center', 'Keller Auditorium and Arlene Schnitzer Concert Hall', 'Oregon Health & Science University and Portland State University', 'Corporate campuses in nearby Beaverton and Hillsboro'],
+    events: ['the Portland Rose Festival', 'the Portland Marathon', 'trade shows and conventions at the Oregon Convention Center'],
+    uses: [
+      ['live-events', 'Multi-camera streaming and recording for conventions, summits, galas, and brand events'],
+      ['tv-commercial-production', 'Commercials and brand films for broadcast, streaming, and social campaigns'],
+      ['interview-testimonial-video', 'Documentary-style customer and founder stories'],
+      ['corporate-video-production', 'Internal, recruiting, and product video for regional and national companies'],
+      ['social-media-video', 'Short cuts of a larger shoot, sized for each platform'],
+    ],
+    scale: 'Portland audiences can spot a script from a mile away. For testimonials and brand work we lean on our documentary background: real conversations, natural settings, and an edit that sounds like the person talking.',
+    nearby: ['vancouver', 'salem', 'eugene'],
+    localFaq: { q: 'Do you work with agencies on Portland commercial projects?', a: 'Yes. We can take a project from concept to final delivery, or step in as the production team for an agency that already has the creative and the client.' },
+  },
+  {
+    slug: 'salem', name: 'Salem', state: 'OR', county: 'Marion and Polk Counties', pop: 'about 180,000', region: 'Oregon', major: true,
+    intro: "Video and live streaming for Salem's state agencies, associations, healthcare providers, and Willamette Valley businesses.",
+    sectors: ['state government', 'agriculture and food processing', 'healthcare', 'associations and nonprofits', 'higher education'],
+    places: ['Salem Convention Center', 'The Oregon State Capitol', 'The Elsinore Theatre', 'Oregon State Fair & Exposition Center', 'Willamette University and Chemeketa Community College'],
+    events: ['the Oregon State Fair', 'the Salem Art Fair & Festival', 'the World Beat Festival'],
+    uses: [
+      ['live-events', 'Streaming for association conferences, public meetings, and award banquets'],
+      ['corporate-video-production', 'Training and public information video for agencies, processors, and employers'],
+      ['interview-testimonial-video', 'Member, patient, and grower stories'],
+      ['nonprofit-fundraising-video', 'Campaign and impact films for statewide nonprofits'],
+      ['aerial-drone-video', 'Licensed and insured aerial video of farms, vineyards, and facilities'],
+    ],
+    scale: 'An annual association conference is more than a stream. With the right plan, the same two days can produce session recordings for members, short interviews with leadership, and a recap that helps sell next year.',
+    nearby: ['portland', 'eugene', 'vancouver'],
+    localFaq: { q: 'Can you record every session at a conference in Salem?', a: 'Yes. Send us the schedule and room list. We will tell you how many cameras and operators it takes, and which sessions are worth streaming live and which are better recorded.' },
+  },
+  {
+    slug: 'eugene', name: 'Eugene', state: 'OR', county: 'Lane County', pop: 'about 178,000', region: 'Oregon', major: true,
+    intro: "Event, university, and brand video for Eugene, from conference streams and speaker series to testimonials and commercials for Lane County businesses.",
+    sectors: ['higher education and research', 'healthcare', 'sports and running', 'technology and software', 'food and beverage manufacturing'],
+    places: ['University of Oregon, including Hayward Field and Matthew Knight Arena', 'Hult Center for the Performing Arts', 'Graduate by Hilton Eugene and its conference center', 'Lane Events Center', 'Downtown Eugene and the 5th Street Public Market'],
+    events: ['the Prefontaine Classic', 'the Eugene Marathon', 'the Oregon Bach Festival'],
+    uses: [
+      ['live-events', 'Streaming for symposiums, performances, athletics banquets, and conferences'],
+      ['interview-testimonial-video', 'Researcher, student, athlete, and customer stories'],
+      ['tv-commercial-production', 'Commercials and brand films for food, fitness, and consumer companies'],
+      ['corporate-video-production', 'Recruiting, training, and product video for local employers'],
+    ],
+    scale: 'University and research projects need a crew that can listen, ask good follow-up questions, and make a complicated subject clear without flattening it. That is the part of the job we like best.',
+    nearby: ['salem', 'portland', 'bend', 'medford'],
+    localFaq: { q: 'Can you stream a lecture or performance in Eugene?', a: 'Yes. We use several cameras, take audio from the house sound system when it is available, and can show slides alongside the speaker.' },
+  },
+  {
+    slug: 'bend', name: 'Bend', state: 'OR', county: 'Deschutes County', pop: 'about 105,000', region: 'Oregon', major: true,
+    intro: "Commercial, corporate, and event video for Bend and Central Oregon, where outdoor brands, breweries, startups, and conferences all share the same backdrop.",
+    sectors: ['outdoor and lifestyle brands', 'tourism and hospitality', 'craft beverage', 'healthcare', 'startups and technology'],
+    places: ['Riverhouse Lodge and its convention center', 'Tower Theatre', 'Hayden Homes Amphitheater', 'OSU-Cascades', 'The Old Mill District and the Deschutes River'],
+    events: ['the BendFilm Festival', 'the Bend Fall Festival', 'the Bend Comedy Festival'],
+    uses: [
+      ['tv-commercial-production', 'Commercials and brand films with the high desert and the Cascades behind them'],
+      ['live-events', 'Streaming and recording for conferences, retreats, and company gatherings'],
+      ['interview-testimonial-video', 'Founder, guest, and customer stories'],
+      ['corporate-video-production', 'Company, recruiting, and product video for growing teams'],
+      ['aerial-drone-video', 'Licensed and insured aerial video of resorts, trails, and river country'],
+    ],
+    scale: 'When a company brings its whole team to Bend for a retreat or conference, that is the moment to film. We can cover the sessions, record leadership and employee interviews, and shoot the scenery as part of one production.',
+    nearby: ['eugene', 'salem', 'portland'],
+    localFaq: { q: 'Can you cover a corporate retreat or conference in Bend?', a: 'Yes. We can record or stream the sessions, film short interviews between them, and edit a recap for the people who could not make it.' },
+  },
+  {
+    slug: 'medford', name: 'Medford', state: 'OR', county: 'Jackson County', pop: 'about 85,000', region: 'Oregon', major: true,
+    intro: "Commercials, testimonials, corporate video, and event coverage for Medford and the Rogue Valley.",
+    sectors: ['healthcare', 'automotive and retail', 'wine, pears, and specialty food', 'tourism and the arts', 'manufacturing and wood products'],
+    places: ['The Craterian Theater at the Collier Center', 'The Holly Theatre', 'Rogue X', 'Asante Rogue Regional Medical Center', 'The Expo in nearby Central Point'],
+    events: ['the Pear Blossom Festival', 'the Britt Music & Arts Festival in Jacksonville', 'the Oregon Shakespeare Festival in Ashland'],
+    uses: [
+      ['tv-commercial-production', 'TV and streaming commercials for retailers, dealers, and regional brands'],
+      ['interview-testimonial-video', 'Patient, client, and customer testimonials'],
+      ['live-events', 'Streaming for performances, conferences, and community events'],
+      ['corporate-video-production', 'Recruiting, training, and brand video for Southern Oregon employers'],
+      ['social-media-video', 'Content for wineries, lodging, and restaurants'],
+    ],
+    scale: 'A regional brand usually needs more than one spot. We can shoot a group of commercials and testimonials back to back, so the look stays consistent and you have material for the whole year.',
+    nearby: ['eugene', 'bend'],
+    localFaq: { q: 'Can you film several commercials in one production in Medford?', a: 'Yes, and it is often the better value. We script and schedule the spots together, then deliver them in the lengths your TV, streaming, and social media placements need.' },
   },
 ];
 

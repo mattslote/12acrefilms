@@ -49,8 +49,20 @@
 - [Walla Walla, WA](https://www.12acrefilms.com/areas/walla-walla)
 - [Kalispell, MT](https://www.12acrefilms.com/areas/kalispell)
 - [Missoula, MT](https://www.12acrefilms.com/areas/missoula)
+- [Seattle, WA](https://www.12acrefilms.com/areas/seattle)
+- [Bellevue, WA](https://www.12acrefilms.com/areas/bellevue)
+- [Tacoma, WA](https://www.12acrefilms.com/areas/tacoma)
+- [Everett, WA](https://www.12acrefilms.com/areas/everett)
+- [Olympia, WA](https://www.12acrefilms.com/areas/olympia)
+- [Bellingham, WA](https://www.12acrefilms.com/areas/bellingham)
+- [Vancouver, WA](https://www.12acrefilms.com/areas/vancouver)
+- [Portland, OR](https://www.12acrefilms.com/areas/portland)
+- [Salem, OR](https://www.12acrefilms.com/areas/salem)
+- [Eugene, OR](https://www.12acrefilms.com/areas/eugene)
+- [Bend, OR](https://www.12acrefilms.com/areas/bend)
+- [Medford, OR](https://www.12acrefilms.com/areas/medford)
 
 ## Contact
 - Email: matt@12acrefilms.com
 - Phone: 509.339.5227
-- Service area: Spokane, Spokane Valley, Liberty Lake, Cheney, Coeur d'Alene, Pullman, Moscow, Tri-Cities, Yakima, Missoula
+- Service area: Spokane, Spokane Valley, Liberty Lake, Cheney, Coeur d'Alene, Pullman, Moscow, Tri-Cities, Yakima, Missoula, Seattle, Bellevue, Tacoma, Everett, Olympia, Bellingham, Vancouver WA, Portland, Salem, Eugene, Bend, Medford

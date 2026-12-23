@@ -53,7 +53,8 @@ export const services: Service[] = [
       {
         h2: 'Live streaming by city',
         paras: [
-          'We stream events in [Spokane](/live-events/spokane), [Spokane Valley](/live-events/spokane-valley), and the West Plains towns of [Cheney](/live-events/cheney), [Airway Heights](/live-events/airway-heights), and [Medical Lake](/live-events/medical-lake), as well as [Coeur d\'Alene](/live-events/coeur-d-alene), [Post Falls](/live-events/post-falls), and [Pullman](/live-events/pullman), and across the Inland Northwest. Each city page covers local venues, events, and pricing.',
+          'We stream events in [Spokane](/live-events/spokane), [Spokane Valley](/live-events/spokane-valley), and the West Plains towns of [Cheney](/live-events/cheney), [Airway Heights](/live-events/airway-heights), and [Medical Lake](/live-events/medical-lake), as well as [Coeur d\'Alene](/live-events/coeur-d-alene), [Post Falls](/live-events/post-falls), and [Pullman](/live-events/pullman), and across the Inland Northwest. Each city page covers local venues and events.',
+          'For conferences and larger events in Western Washington and Oregon, see [Seattle](/live-events/seattle), [Bellevue](/live-events/bellevue), [Tacoma](/live-events/tacoma), [Everett](/live-events/everett), [Olympia](/live-events/olympia), [Bellingham](/live-events/bellingham), [Vancouver](/live-events/vancouver), [Portland](/live-events/portland), [Salem](/live-events/salem), [Eugene](/live-events/eugene), [Bend](/live-events/bend), and [Medford](/live-events/medford).',
         ],
       },
       {
