@@ -42,7 +42,7 @@ const schema = [
   <Breadcrumbs trail={[{ label: 'Home', href: '/' }, { label: 'Areas we serve', href: '/areas' }, { label: a.name }]} />
   {a.video && <link slot="head" rel="preconnect" href="https://framerate.tv" />}
   {a.video && <link slot="head" rel="preload" as="image" href={a.video.poster} fetchpriority="high" />}
-  <section class={a.video ? 'hero has-video' : 'hero'} style={a.video ? `padding-top:70px;--hero-img:url('${a.video.poster}')` : 'padding-top:70px'}>
+  <section class={a.video ? 'hero has-video' : 'hero'} style={a.video ? `padding-top:70px;--hero-img:url('${a.video.poster}')` : a.major ? 'padding-top:70px;--hero-img:none' : 'padding-top:70px'}>
     {a.video && (
       <div class="hero-bg" aria-hidden="true">
         <iframe id="hero-bg-video" src={`${a.video.embed}&autoplay=1&muted=1&loop=1&controls=0`} title={a.video.title} allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>

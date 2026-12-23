@@ -54,7 +54,7 @@ const video = a.major ? a.video : undefined;
 
   {video && <link slot="head" rel="preconnect" href="https://framerate.tv" />}
   {video && <link slot="head" rel="preload" as="image" href={video.poster} fetchpriority="high" />}
-  <section class={video ? 'hero has-video' : 'hero'} style={video ? `padding-top:70px;--hero-img:url('${video.poster}')` : 'padding-top:70px'}>
+  <section class={video ? 'hero has-video' : 'hero'} style={video ? `padding-top:70px;--hero-img:url('${video.poster}')` : a.major ? 'padding-top:70px;--hero-img:none' : 'padding-top:70px'}>
     {video && (
       <div class="hero-bg" aria-hidden="true">
         <iframe id="hero-bg-video" src={`${video.embed}&autoplay=1&muted=1&loop=1&controls=0`} title={video.title} allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
