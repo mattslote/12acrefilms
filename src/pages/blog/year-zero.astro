@@ -1,0 +1,152 @@
+---
+// Matt's 2026 year-end letter: a long post with linked chapters, so it has its own page
+// instead of an entry in posts.json. To list it on /blog and let search engines index it, set
+// `listed` to true here, drop the sitemap exclusion in astro.config.mjs, and add it to blog/index.astro.
+import Base from '../../layouts/Base.astro';
+import site from '../../data/site.json';
+
+const listed = false;
+const title = 'Year Zero';
+const date = '2026-12-28';
+const description = 'Why I started over for the second time, and the growth that resulted. A year-end letter from Matt Slotemaker of 12 Acre Films.';
+const url = 'https://www.12acrefilms.com/blog/year-zero';
+const video = 'https://framerate.tv/embed/5b80602f-5d84-4513-ac9e-a99690ba6f09?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal';
+const chapters = [
+  { id: 'starting-again', name: 'Starting again', teaser: 'leaving a partnership and coming back to 12 Acre Films' },
+  { id: 'year-zero-for-ai', name: 'Is This Year Zero for AI Too?', teaser: 'what bothers me about it, and where I draw the line' },
+  { id: 'punching-above-my-weight', name: 'Punching above my weight', teaser: 'how I use it anyway' },
+  { id: 'branching-out', name: 'Branching out', teaser: 'old tapes and funerals' },
+  { id: 'the-work', name: 'The work', teaser: 'a few projects from this year' },
+  { id: '2026-reviewed', name: '2026 Reviewed', teaser: 'what got me through, and what I’m taking with me' },
+  { id: 'what-to-expect-in-2027', name: 'What to expect in 2027', teaser: 'what’s coming up, and how to work with me' },
+];
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'BlogPosting',
+    headline: title, description, url, mainEntityOfPage: url,
+    datePublished: date, dateModified: date,
+    image: new URL(site.heroImage, Astro.site).href,
+    author: { '@type': 'Person', name: 'Matt Slotemaker', url: 'https://www.12acrefilms.com/about' },
+    publisher: { '@id': 'https://www.12acrefilms.com/#business' },
+  },
+];
+---
+<Base title={title} description={description} ogType="article" publishedTime={date} schema={schema} noindex={!listed}>
+  <section>
+    <article class="wrap narrow prose letter">
+      <p class="eyebrow"><a href="/blog" style="text-decoration:none">← Blog</a></p>
+      <h1>Year Zero</h1>
+      <p class="sub">Why I started over for the second time, and the growth that resulted</p>
+      <p>2026 was the hardest year of my career. This is the long version. Each chapter stands on its own, so start with whatever you’re drawn to.</p>
+
+      <nav class="chapters" id="chapters" aria-labelledby="pick">
+        <p id="pick"><strong>Pick a chapter</strong></p>
+        <ol>
+          {chapters.map((c) => <li><a href={`#${c.id}`}>{c.name}</a><span>: {c.teaser}</span></li>)}
+        </ol>
+      </nav>
+
+      <h2 id="starting-again">1. Starting again</h2>
+      <p>At the end of 2025 I made the hardest decision of my career: to leave Vexing Media as a partner and go back to self-employment, returning to the company I started 10 years ago, after a 3-year hiatus.</p>
+      <p>I learned and grew so much as part of that team, especially professionally. It’s great to have a group of people to work alongside. We still get along great, and we collaborate every week to serve the clients we share.</p>
+      <p>I joined Vexing because I was tired of the hustle. I hoped that by joining forces, we’d become big enough to draw the work in without my having to try as hard as I did on my own. That didn’t end up being the case, and I discovered something about myself: I need more skin in the game. I <u>need</u> the hustle. So as some of our bigger federal contracts were wrapping up at the end of 2025, I decided to push off and paddle my own canoe.</p>
+      <p>But if I’m being vulnerable, I stepped into 2026 scared. I didn’t know how I would make it through the year. I applied for some in-house jobs. I had a couple of big projects pass me by. For much of the year I was looking for an exit from the uncertainty that is a constant grate on the back of my mind.</p>
+      <p>But necessity is the mother of invention. Or if I put that in my own words: sometimes humans do their best when things are shitty. Pardon the language. I’m learning that when times are tough, we develop resilience and creative solutions. We learn what we’re capable of.</p>
+      <p>And thankfully, I wasn’t starting from scratch. I had existing contracts, and I have Ten Capital, where I make weekly content and share an office. But supporting a family of 6 is far different from a decade ago, when it was just the wife and our oldest, who was still a baby. Life is more complicated now! More competition in video production, cost of living is higher, and AI has taken over...everything?</p>
+      <p class="back"><a href="#chapters">↑ Chapters</a></p>
+
+      <h2 id="year-zero-for-ai">2. Is This Year Zero for AI Too?</h2>
+      <p>My view on AI is nuanced. I don’t love how AI companies are sapping up available resources, copying creative output, destroying real art in the process of digitization, and just generally seeming to steamroll forward without considering the potential future impact, at least in the way we perceive them. I use Claude from Anthropic, which, compared to the competition, seems to be less terrible more of the time, but I hold that loosely. I just know that we’re living in the AI future now. 2026 is, I think, what we’ll see as year zero: The year AI really took over how we do work and think about work. I don’t have the luxury of digging in my heels and fighting to go back to the way it used to be (though I also wish for that on many days), which means I have to embrace the opportunities it provides to continue to bring in and serve clients better than I could before.</p>
+      <h3>Using AI and where I draw the line on client work</h3>
+      <p>I never use AI to create something without the client knowing, and I usually don’t offer it first. Generally I let the client ask. On a couple of occasions I’ve turned to AI to fix something that couldn’t be fixed any other way.</p>
+      <p>For example, I used a voice clone to repair a sentence that was garbled by a hot mic during a TEDx event. A couple of other times I used one to have a TEDx speaker say something different than they originally said. Once it was a misspeak, and the other was an instance where a statement that was factually hard to support was restated to be more accurate. In those instances I crafted the repairs with the knowledge and participation of the speakers.</p>
+      <p>There are other AI tools, like noise removal for audio, that have become a regular part of my workflow. Since that isn’t generating something that didn’t exist, I don’t run it by the client.</p>
+      <p>For animation, I use AI to write the expressions I use in After Effects. I never grasped how they work in a meaningful way, and it’s nice to have that advanced toolset at my disposal now.</p>
+      <p class="back"><a href="#chapters">↑ Chapters</a></p>
+
+      <h2 id="punching-above-my-weight">3. Punching above my weight</h2>
+      <p>I’ve used AI to level up the business in a way that just totally was impossible previously. And not like, “I can’t afford that.” Actually impossible.</p>
+      <p>For years I’ve been quietly jealous of coders and developers for their seemingly wizard-like mastery of using a secret language to make computers do cool stuff. I have had ideas that I haven’t pursued because, “Why? I can’t make that, I don’t have time to learn, and I’m not going to pay someone else to make it.”</p>
+      <p>Now I’m able to use plain-language commands and stumble my way into useful tools, software, and games that offer solutions or sometimes ask a question. A few things I’ve done include the following:</p>
+      <h3>Internet and AI presence throughout the Pacific Northwest</h3>
+      <p>I’ve scaled the 12 Acre Films website and expanded the services pages to show what kinds of video production I do and grab web and AI search results more easily. And I’m doing it by highlighting the benefits of working with a small company. Lots of clients prefer working with a smaller operation, and you can’t get smaller than 1.</p>
+      <h3>Phone Answering Service</h3>
+      <p>I built an AI phone service that answers client calls when I’m not available and takes down the details of the project and summarizes them for me. I just launched this at the beginning of December, so it’s still very new. Feel free to help me test it by calling <a href="tel:+15093214036">509-321-4036</a> and tell the agent about a job or about anything at all! The more edge cases it has to navigate, the better I can prepare it for the next person.</p>
+      <h3>Client Pipeline Manager</h3>
+      <p>I’ve built an all-in-one CRM, project manager, contracting and invoicing system that handles the whole client relationship, from the first inquiry email all the way through the final invoice.</p>
+      <p>I was just on a call sharing how creating these tools has shifted how I think about software. Before, I saw software as a static entity. It does what it does, and I have to learn and adjust how I operate to use it. But now it’s flipped. I can make solutions that fit my problems, and I can mold them to work the way I want.</p>
+      <p>These 3 initiatives have really allowed me to punch above my weight. I can focus more on running the business and offering really personalized client service. I’ve only started working on these extensively in the last 3 months, and the payoff is already apparent. I was even able to cancel my Squarespace subscriptions, while maintaining more control over my website than ever before.</p>
+      <h3>What I made on the side</h3>
+      <p><a href="https://pxlstream.com">Pxlstream</a> is a way to quickly log all the stuff in your home, an idea I pursued after the August fires. Seeing the stories of how people lost everything stirred that latent fear I think a lot of people in fire-prone areas have, and I pursued a solution that uses AI and the camera in my pocket.</p>
+      <p>There are also a handful of app games that the kids and I play with each other. They’re all in one app called <a href="https://apps.apple.com/us/app/game-cabinet/id6827361924">Game Cabinet</a>. It’s actually in the Apple App Store and can be downloaded for free by anyone.</p>
+      <p>The feature I’m most proud of is local multiplayer. It only links with other devices within a 10-meter radius, so you have to be hanging out with the people you play against.</p>
+      <p>I also developed a couple of slow games. Slow Burn is my favorite. It’s just a campfire. You’re stationary, and the world is on a 2-hour cycle while you stoke the fire for as long as you want. It’s very zen, and it’s extra helpful if I’m struggling to settle my brain when it’s time to sleep. It’s also in Game Cabinet.</p>
+      <p class="back"><a href="#chapters">↑ Chapters</a></p>
+
+      <h2 id="branching-out">4. Branching out</h2>
+      <p>This year I started tapping into a broader range of skills to offer more services on the website.</p>
+      <p>One is media digitization, which I’m passionate about. Preserving old tapes, film and photos is so important, because they don’t last forever. I’ve developed a process for digitizing VHS, Hi8, and MiniDV. I’m working on getting U-matic as well. I’ve scanned slides and photos too. There’s a treasure-hunt element to it that I find really rewarding, and knowing the media is preserved is super satisfying too.</p>
+      <p>Another service I’m promoting is funeral filming and live streaming. There aren’t many videographers dedicated to it. Funerals are not as glamorous as weddings, but I believe they’re a critical part of the grieving process, and it’s a service that will be in more demand as the population ages, and people who are unable to travel still would like to be part of the ceremony.</p>
+      <p class="back"><a href="#chapters">↑ Chapters</a></p>
+
+      <h2 id="the-work">5. The work</h2>
+      <h3>Cancer Can’t</h3>
+      <p>I’ve been working with Cancer Can’t to create their annual fundraiser video since 2016. In that time they’ve raised millions of dollars to help families in the region who are facing cancer.</p>
+      <figure>
+        <div class="player"><iframe src={video} title="Cindy and Bo’s story, a Cancer Can’t testimonial" loading="lazy" allow="fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption class="muted"><a href="https://framerate.tv/watch/Qo2ENy85">Watch Cindy and Bo’s story</a></figcaption>
+      </figure>
+      <h3>Finishing a fundraising video</h3>
+      <p>A nonprofit needed a video to show donors the new building they’re raising money for. I was called in partway through. Some of the footage they already had was good, but a couple of the interviews had technical problems, including the most important one, with the executive director. Instead of starting over, I built on what was there.</p>
+      <ul>
+        <li><strong>Reshot</strong> the executive director’s interview</li>
+        <li><strong>Kept</strong> the good footage from the first shoot</li>
+        <li><strong>Added</strong> interviews I’d filmed with them a couple of years ago</li>
+        <li><strong>Flew</strong> the drone over the site of the new construction, then animated the new design into the aerial footage</li>
+      </ul>
+      <p>That last shot is the purpose of the whole video: it lets people see the building before it exists.</p>
+      <h3>Spokane Community College graduation</h3>
+      <p>With Vexing Media, I directed the graduation live streams for Spokane Community College and Spokane Falls Community College, with around 2,500 people attending. We had 5 cameras with 4 operators, live streamed and on the jumbotron, with live ASL and text transcription. It was a logistical challenge, but the final product was the best-looking live graduation video that SCC has had. That’s not just my opinion!</p>
+      <h3>In the community</h3>
+      <p>I’m now on the board of Northwest X Talks, the nonprofit that runs TEDx Spokane, and in November I was appointed to the City of Cheney’s first arts commission! The annual TEDx Spokane event is coming up at the end of January, and we’re working hard to get that together. Our efforts in Cheney are still coming together, but I’m excited to see what we’re able to do together.</p>
+      <h3>On the blog</h3>
+      <p>I’m writing a series about old video gear called Collecting Dust. It starts with the Canon 5D Mark II. Next up is the Zoom H4n, which opened up the door for professional-sounding on-site audio in a small package. There’s no set schedule for this, but I hope to drop a new post every month or two.</p>
+      <p class="back"><a href="#chapters">↑ Chapters</a></p>
+
+      <h2 id="2026-reviewed">6. 2026 Reviewed</h2>
+      <p>This was a hard year. But hard doesn’t mean bad. It just means I had to grow in uncomfortable ways or because of uncomfortable circumstances. What got me through was the strong relationships I’ve built over my 15+ years in Spokane and the clients who trust me to create videos and content for them that fit their needs.</p>
+      <p>Coming out of 2026 I can see that I’m a more capable business owner, and the business has a foundation that can withstand more of the difficulties that are inevitable, because while I hope 2027 is better, there are no guarantees!</p>
+      <p class="back"><a href="#chapters">↑ Chapters</a></p>
+
+      <h2 id="what-to-expect-in-2027">7. What to expect in 2027</h2>
+      <p>As I mentioned, the first big project of the year will be TEDx Spokane on January 30, which includes editing after the fact.</p>
+      <p>I’m going to launch a podcast, which is something I’ve been thinking of for years, and I’m finally going to make the leap.</p>
+      <p>For the last 3 years I’ve taken a bit of time off for a springtime road trip with the family. We’ve traveled through every state west of the Rockies, and into Texas. This spring the itinerary includes going east into the Dakotas and Wyoming to tour national parks, caves, and monuments! This is a highlight of our year, and I love being able to unplug to spend quality time with the family on these adventures.</p>
+      <p>Beyond that, there’s more uncertainty! So if you have something in mind, <a href="/contact">tell me about it</a>.</p>
+      <p>Matt</p>
+    </article>
+  </section>
+</Base>
+
+<style>
+  .letter p, .letter li, .letter h1, .letter h2, .letter h3 { text-wrap: pretty; overflow-wrap: break-word; }
+  .letter .sub { font-size: 1.25rem; line-height: 1.45; color: var(--muted); margin-bottom: 1.6em; text-wrap: balance; }
+  .letter h2 { font-weight: 600; margin-top: 2.2em; padding-top: 1.4em; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
+  .letter h3 { font-weight: 600; margin-top: 1.7em; line-height: 1.3; }
+  .letter h2 + h3 { margin-top: .4em; }
+  .letter ul { padding-left: 1.2em; margin: 0 0 1.2em; }
+  .letter li { margin-bottom: .5em; color: #2b2e33; }
+  .letter strong { font-weight: 600; }
+  .chapters { background: var(--surface); border-radius: var(--radius); padding: 22px 24px 14px; margin: 32px 0 0; scroll-margin-top: 16px; }
+  .chapters p { margin: 0 0 .6em; }
+  .chapters ol { margin: 0; padding-left: 1.4em; }
+  .chapters li { padding: 4px 0; margin-bottom: .3em; }
+  .chapters a { font-weight: 600; color: var(--accent); }
+  .back { font-size: .85rem; margin-top: 1.8em; }
+  .back a { display: inline-block; padding: 6px 0; color: var(--muted); text-decoration: none; }
+  .back a:hover { color: var(--text); }
+  figure { margin: 24px 0 32px; }
+  figcaption { font-size: .85rem; margin-top: 8px; }
+  .player { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #000; }
+  .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>

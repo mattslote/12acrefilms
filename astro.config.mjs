@@ -6,5 +6,5 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [sitemap({ filter: (page) => !/\/404$/.test(page) })],
+  integrations: [sitemap({ filter: (page) => !/\/(404|blog\/year-zero)$/.test(page) })],
 });
