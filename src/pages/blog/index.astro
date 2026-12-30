@@ -1,7 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import posts from '../../data/posts.json';
-const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
+// Year Zero has its own page (year-zero.astro), so it's added here by hand.
+const yearZero = { slug: 'year-zero', title: 'Year Zero', date: '2026-12-28', image: '', body: ['x'] };
+const sorted = [yearZero, ...posts].sort((a, b) => b.date.localeCompare(a.date));
 const fmt = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 <Base title="Video Production Blog" description="Notes on video production and filmmaking from 12 Acre Films, a Spokane, WA video production company.">

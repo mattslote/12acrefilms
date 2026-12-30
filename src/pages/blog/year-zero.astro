@@ -1,11 +1,10 @@
 ---
 // Matt's 2026 year-end letter: a long post with linked chapters, so it has its own page
-// instead of an entry in posts.json. To list it on /blog and let search engines index it, set
-// `listed` to true here, drop the sitemap exclusion in astro.config.mjs, and add it to blog/index.astro.
+// instead of an entry in posts.json. It's listed on /blog by hand in blog/index.astro.
 import Base from '../../layouts/Base.astro';
 import site from '../../data/site.json';
 
-const listed = false;
+const listed = true;
 const title = 'Year Zero';
 const date = '2026-12-28';
 const description = 'Why I started over for the second time, and the growth that resulted. A year-end letter from Matt Slotemaker of 12 Acre Films.';
