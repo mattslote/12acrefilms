@@ -35,9 +35,13 @@ const schema = [
   <section>
     <article class="wrap narrow prose letter">
       <p class="eyebrow"><a href="/blog" style="text-decoration:none">← Blog</a></p>
-      <h1>Year Zero</h1>
-      <p class="sub">Why I started over for the second time, and the growth that resulted</p>
-      <img class="lead-photo" src={image} alt={imageAlt} width="1600" height="900" fetchpriority="high" decoding="async" />
+      <header class="lead">
+        <img class="lead-photo" src={image} alt={imageAlt} width="1600" height="900" fetchpriority="high" decoding="async" />
+        <div class="lead-text">
+          <h1>Year Zero</h1>
+          <p class="sub">Why I started over for the second time, and the growth that resulted</p>
+        </div>
+      </header>
       <p>2026 was the hardest year of my career. This is the long version. Each chapter stands on its own, so start with whatever you’re drawn to.</p>
 
       <nav class="chapters" id="chapters" aria-labelledby="pick">
@@ -132,7 +136,6 @@ const schema = [
 
 <style>
   .letter p, .letter li, .letter h1, .letter h2, .letter h3 { text-wrap: pretty; overflow-wrap: break-word; }
-  .letter .sub { font-size: 1.25rem; line-height: 1.45; color: var(--muted); margin-bottom: 1.6em; text-wrap: balance; }
   .letter h2 { font-weight: 600; margin-top: 2.2em; padding-top: 1.4em; border-top: 1px solid var(--line); scroll-margin-top: 8px; }
   .letter h3 { font-weight: 600; margin-top: 1.7em; line-height: 1.3; }
   .letter h2 + h3 { margin-top: .4em; }
@@ -145,7 +148,13 @@ const schema = [
   .chapters li { padding: 4px 0; margin-bottom: .3em; }
   .chapters a { font-weight: 600; color: var(--accent); }
   .letter .note { font-size: .85rem; color: var(--muted); scroll-margin-top: 40vh; }
-  .lead-photo { width: 100%; height: auto; border-radius: var(--radius); margin: 0 0 28px; }
+  .lead { position: relative; border-radius: var(--radius); overflow: hidden; margin: 0 0 28px; background: #1f3a63; }
+  .lead-photo { width: 100%; height: auto; }
+  .lead::after { content: ''; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(8, 20, 44, .6), rgba(8, 20, 44, .28) 38%, transparent 60%); }
+  .lead-text { position: absolute; z-index: 1; top: 0; left: 0; width: min(78%, 480px); padding: clamp(14px, 4vw, 32px); }
+  @media (max-width: 560px) { .lead-text { width: 100%; } .lead::after { background: linear-gradient(180deg, rgba(8, 20, 44, .62), rgba(8, 20, 44, .4) 45%, transparent 65%); } }
+  .letter .lead h1 { color: #fff; margin: 0 0 .2em; font-size: clamp(1.9rem, 7vw, 3.6rem); }
+  .letter .lead .sub { color: #fff; margin: 0; font-size: clamp(.9rem, 2.6vw, 1.25rem); font-weight: 400; line-height: 1.4; text-wrap: balance; }
   .back { font-size: .85rem; margin-top: 1.8em; }
   .back a { display: inline-block; padding: 6px 0; color: var(--muted); text-decoration: none; }
   .back a:hover { color: var(--text); }
