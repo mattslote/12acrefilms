@@ -2,11 +2,12 @@
 // Matt's 2026 year-end letter: a long post with linked chapters, so it has its own page
 // instead of an entry in posts.json. It's listed on /blog by hand in blog/index.astro.
 import Base from '../../layouts/Base.astro';
-import site from '../../data/site.json';
 
 const listed = true;
 const title = 'Year Zero';
 const date = '2026-12-28';
+const image = '/img/blog/year-zero-spokane-falls.jpg';
+const imageAlt = 'The Spokane River and falls at sunset, with a suspension footbridge and the downtown Spokane skyline';
 const description = 'Why I started over for the second time, and the growth that resulted. A year-end letter from Matt Slotemaker of 12 Acre Films.';
 const url = 'https://www.12acrefilms.com/blog/year-zero';
 const video = 'https://framerate.tv/embed/5b80602f-5d84-4513-ac9e-a99690ba6f09?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal';
@@ -24,18 +25,19 @@ const schema = [
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     headline: title, description, url, mainEntityOfPage: url,
     datePublished: date, dateModified: date,
-    image: new URL(site.heroImage, Astro.site).href,
+    image: new URL(image, Astro.site).href,
     author: { '@type': 'Person', name: 'Matt Slotemaker', url: 'https://www.12acrefilms.com/about' },
     publisher: { '@id': 'https://www.12acrefilms.com/#business' },
   },
 ];
 ---
-<Base title={title} description={description} ogType="article" publishedTime={date} schema={schema} noindex={!listed}>
+<Base title={title} description={description} image={image} imageAlt={imageAlt} ogType="article" publishedTime={date} schema={schema} noindex={!listed}>
   <section>
     <article class="wrap narrow prose letter">
       <p class="eyebrow"><a href="/blog" style="text-decoration:none">← Blog</a></p>
       <h1>Year Zero</h1>
       <p class="sub">Why I started over for the second time, and the growth that resulted</p>
+      <img class="lead-photo" src={image} alt={imageAlt} width="1600" height="900" fetchpriority="high" decoding="async" />
       <p>2026 was the hardest year of my career. This is the long version. Each chapter stands on its own, so start with whatever you’re drawn to.</p>
 
       <nav class="chapters" id="chapters" aria-labelledby="pick">
@@ -143,6 +145,7 @@ const schema = [
   .chapters li { padding: 4px 0; margin-bottom: .3em; }
   .chapters a { font-weight: 600; color: var(--accent); }
   .letter .note { font-size: .85rem; color: var(--muted); scroll-margin-top: 40vh; }
+  .lead-photo { width: 100%; height: auto; border-radius: var(--radius); margin: 0 0 28px; }
   .back { font-size: .85rem; margin-top: 1.8em; }
   .back a { display: inline-block; padding: 6px 0; color: var(--muted); text-decoration: none; }
   .back a:hover { color: var(--text); }
