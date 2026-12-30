@@ -129,10 +129,41 @@ const schema = [
       <p>I’m going to launch a podcast, which is something I’ve been thinking of for years, and I’m finally going to make the leap.</p>
       <p>For the last 3 years I’ve taken a bit of time off for a springtime road trip with the family. We’ve traveled through every state west of the Rockies, and into Texas. This spring the itinerary includes going east into the Dakotas and Wyoming to tour national parks, caves, and monuments! This is a highlight of our year, and I love being able to unplug to spend quality time with the family on these adventures.</p>
       <p>Beyond that, there’s more uncertainty! So if you have something in mind, <a href="/contact">tell me about it</a>.</p>
-      <p>Matt</p>
+      <p id="letter-end">Matt</p>
     </article>
   </section>
 </Base>
+
+<script>
+  // GA4 events for this post. They call gtag directly because track12() also reports to Meta as a "Contact".
+  //   blog_chapter_read  a chapter stayed on screen for 5 seconds   { chapter }
+  //   blog_finish        the reader reached the end
+  //   blog_to_site       clicked from the post to the rest of the site or the contact form   { destination }
+  const send = (name: string, params: Record<string, string> = {}) =>
+    (window as any).gtag?.('event', name, { post: 'year-zero', ...params });
+
+  document.addEventListener('click', (e) => {
+    const t = (e.target as HTMLElement).closest<HTMLElement>('a[href], .contact-open');
+    if (!t) return;
+    if (t.matches('.contact-open, a[href="/contact"]')) return send('blog_to_site', { destination: '/contact' });
+    const a = t as HTMLAnchorElement;
+    if (a.origin === location.origin && a.pathname !== location.pathname) send('blog_to_site', { destination: a.pathname });
+  }, true);
+
+  const heads = [...document.querySelectorAll<HTMLElement>('.letter h2[id]')];
+  const end = document.getElementById('letter-end');
+  const read = new Set<string>();
+  let current = '', since = 0, done = false;
+  const timer = setInterval(() => {
+    if (document.hidden) { since = Date.now(); return; }
+    const line = innerHeight * 0.6;
+    const id = heads.filter((h) => h.getBoundingClientRect().top < line).pop()?.id ?? '';
+    if (id !== current) { current = id; since = Date.now(); }
+    else if (id && !read.has(id) && Date.now() - since >= 5000) { read.add(id); send('blog_chapter_read', { chapter: id }); }
+    if (!done && end && end.getBoundingClientRect().top < innerHeight && read.size) { done = true; send('blog_finish'); }
+    if (done && read.size === heads.length) clearInterval(timer);
+  }, 1000);
+</script>
 
 <style>
   .letter p, .letter li, .letter h1, .letter h2, .letter h3 { text-wrap: pretty; overflow-wrap: break-word; }

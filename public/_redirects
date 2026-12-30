@@ -2,6 +2,10 @@
 /get-started /contact 301
 /cart /contact 302
 
+# Tracked link for Matt's LinkedIn post (shows in GA4 as linkedin / social, campaign year-zero)
+/year-zero /blog/year-zero?utm_source=linkedin&utm_medium=social&utm_campaign=year-zero 302
+/year-zero/ /blog/year-zero?utm_source=linkedin&utm_medium=social&utm_campaign=year-zero 302
+
 # City shortcuts: 12acrefilms.com/<city> -> city page
 /spokane /areas/spokane 301
 /spokane/ /areas/spokane 301
