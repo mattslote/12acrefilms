@@ -220,7 +220,7 @@ export const services: Service[] = [
     name: 'Teleprompter Operator & Rentals',
     short: 'Teleprompter operator and prompter rentals for speeches, interviews and video shoots.',
     eyebrow: 'Prompter operator · Teleprompter rental · Presidential prompters',
-    h1: 'Teleprompter operator & rentals in Spokane',
+    h1: 'Teleprompter operator & rentals\u00a0in\u00a0Spokane',
     metaTitle: 'Teleprompter Operator & Rentals in Spokane, WA',
     description: 'Teleprompter operator and teleprompter rentals in Spokane, WA. Book a prompter operator for a speech, shoot or live event, or rent a 17-inch camera prompter.',
     lead: "Hire a prompter operator, rent the teleprompter, or book both together. A skilled operator follows your speaker at their pace, makes script changes on the fly, and keeps the shoot moving, so your talent can sound natural and confident. I bring a 17-inch two-way mirror prompter, and I have operated presidential prompters for speeches and events.",
