@@ -24,7 +24,7 @@ export interface Area {
 }
 
 const cableBridgeVideo: Area['video'] = {
-  embed: 'https://framerate.tv/embed/2297f384-b476-48d0-8500-8b2e69d26dd2?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal',
+  embed: 'https://framerate.tv/embed/2297f384-b476-48d0-8500-8b2e69d26dd2?background=1',
   title: 'Drone footage of the Cable Bridge, Tri-Cities',
   caption: 'Our drone footage of the Cable Bridge over the Columbia River between Pasco and Kennewick.',
   // First frame of the video, shown until the background video fades in
