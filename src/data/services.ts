@@ -27,7 +27,7 @@ export const services: Service[] = [
     h1: 'Spokane live streaming & multi-camera event video production',
     metaTitle: 'Spokane Live Streaming Company | From $850',
     description: 'Spokane livestream company: multi-camera live switching, 1080p streaming to any platform or custom event page, plus a recording. From $850.',
-    lead: "Your event, on screen for everyone who couldn't be in the room. 12 Acre Films provides multi-camera live streaming, live switching, event coverage, and recording for businesses, nonprofits, schools, and organizations in Spokane, Spokane Valley, and across the Inland Northwest.",
+    lead: "Your event, on screen for everyone who couldn't be in the room. 12 Acre Films provides multi-camera live streaming, live switching, event coverage, and recording for businesses, nonprofits, schools, and organizations in Spokane, Spokane Valley, and across the Pacific Northwest.",
     cta: 'Get a live event quote',
     sections: [
       {
@@ -47,13 +47,13 @@ export const services: Service[] = [
       {
         h2: 'Event coverage in Spokane and Spokane Valley',
         paras: [
-          'We cover conferences, galas, school and graduation ceremonies, panels, town halls, concerts, church services, webinars, and hybrid events in Spokane, Spokane Valley, and throughout the Inland Northwest. Tell us the date and venue and we will plan the coverage around it.',
+          'We cover conferences, galas, school and graduation ceremonies, panels, town halls, concerts, church services, webinars, and hybrid events in Spokane, Spokane Valley, and throughout the Pacific Northwest. Tell us the date and venue and we will plan the coverage around it.',
         ],
       },
       {
         h2: 'Live streaming by city',
         paras: [
-          'We stream events in [Spokane](/live-events/spokane), [Spokane Valley](/live-events/spokane-valley), and the West Plains towns of [Cheney](/live-events/cheney), [Airway Heights](/live-events/airway-heights), and [Medical Lake](/live-events/medical-lake), as well as [Coeur d\'Alene](/live-events/coeur-d-alene), [Post Falls](/live-events/post-falls), and [Pullman](/live-events/pullman), and across the Inland Northwest. Each city page covers local venues and events.',
+          'We stream events in [Spokane](/live-events/spokane), [Spokane Valley](/live-events/spokane-valley), and the West Plains towns of [Cheney](/live-events/cheney), [Airway Heights](/live-events/airway-heights), and [Medical Lake](/live-events/medical-lake), as well as [Coeur d\'Alene](/live-events/coeur-d-alene), [Post Falls](/live-events/post-falls), and [Pullman](/live-events/pullman), and across the Pacific Northwest. Each city page covers local venues and events.',
           'For conferences and larger events in Western Washington and Oregon, see [Seattle](/live-events/seattle), [Bellevue](/live-events/bellevue), [Tacoma](/live-events/tacoma), [Everett](/live-events/everett), [Olympia](/live-events/olympia), [Bellingham](/live-events/bellingham), [Vancouver](/live-events/vancouver), [Portland](/live-events/portland), [Salem](/live-events/salem), [Eugene](/live-events/eugene), [Bend](/live-events/bend), and [Medford](/live-events/medford).',
         ],
       },
@@ -131,7 +131,7 @@ export const services: Service[] = [
       { q: 'Do you also record the event?', a: 'Yes. We record the event as part of the live production, and can edit highlights, speaker clips, or a full-length version afterward for social media and your website.' },
       { q: 'What kinds of events do you cover?', a: 'Conferences, speaker series and TEDx-style talks, nonprofit galas and fundraisers, corporate meetings and employee summits, panel discussions, school and university events, concerts and performances, and community events.' },
       { q: 'Do you handle hybrid events with in-person and online audiences?', a: 'Yes. A hybrid event is planned so the people in the room and the people watching online both get a good experience.' },
-      { q: 'Where do you work?', a: "We regularly work in Spokane, Spokane Valley, Liberty Lake, Coeur d'Alene, Cheney, Pullman and Moscow, the Tri-Cities, Yakima, Missoula, and communities throughout the Inland Northwest." },
+      { q: 'Where do you work?', a: "We regularly work in Spokane, Spokane Valley, Liberty Lake, Coeur d'Alene, Cheney, Pullman and Moscow, the Tri-Cities, Yakima, Missoula, and communities throughout the Pacific Northwest." },
       { q: 'What does a livestream company in Spokane do?', a: 'We bring the cameras, audio, switching, and streaming connection to your event, stream it live to your audience, and record it. You focus on your speakers and guests while we handle the technical side.' },
       { q: 'Do you provide camera operators and a live switcher?', a: 'Yes. Multi-camera events include professional camera operators and live switching between angles, plus graphics such as speaker names and sponsor logos if you want them.' },
       { q: 'Can you build a landing page for our live stream?', a: 'Yes. We can create a custom landing page for your event with the live stream embedded, so your audience has a single link to watch. It can include your branding, schedule, and sponsors, and carry the recording afterward.' },
@@ -379,7 +379,7 @@ export const services: Service[] = [
       { q: 'How much does commercial video production cost in Spokane?', a: 'It depends on the scope: how many shooting days, locations, people, and finished videos. Tell me about your project and I will give you a quote that fits your goals and budget.' },
       { q: 'Do you work with small businesses?', a: 'Yes. 12 Acre Films works with small businesses, nonprofits, and larger organizations alike.' },
       { q: 'Can you create social media videos too?', a: 'Yes. See our social media video content page.' },
-      { q: 'Where do you shoot?', a: "Spokane and the Inland Northwest." },
+      { q: 'Where do you shoot?', a: "Spokane and the Pacific Northwest." },
     ],
     related: ['social-media-video', 'interview-testimonial-video', 'nonprofit-fundraising-video', 'teleprompter-operator'],
   },
@@ -398,7 +398,7 @@ export const services: Service[] = [
         h2: 'Video for the work you do',
         paras: [
           'Nonprofit video works best when it is honest, human, and specific. Documentary-style interviews and real moments from your programs tell your story more convincingly than polished slogans.',
-          'Our nonprofit work has been recognized with an ADDY Award, and we have produced fundraising and capital campaign videos for organizations across the Inland Northwest.',
+          'Our nonprofit work has been recognized with an ADDY Award, and we have produced fundraising and capital campaign videos for organizations across the Pacific Northwest.',
         ],
       },
       {
@@ -440,7 +440,7 @@ export const services: Service[] = [
       { q: 'Can you film our fundraising event?', a: 'Yes, and we can also live stream it. See our live event production page.' },
       { q: 'How much does a nonprofit video cost?', a: 'It depends on the length, the number of interviews and shoot days, and how many versions you need for social media and events. We work with a range of budgets, including smaller productions, and can suggest what fits yours. Tell us your goals and budget range through the contact form.' },
       { q: 'What does full-service nonprofit video production include?', a: 'Story planning, interviews and filming, editing, and short cuts for social media, your website, and fundraising events, all handled by one small team.' },
-      { q: 'Do you make social-impact videos for community organizations?', a: 'Yes. We produce documentary-style stories, promotional videos, and interview-based videos for nonprofits and community organizations across Spokane and the Inland Northwest.' },
+      { q: 'Do you make social-impact videos for community organizations?', a: 'Yes. We produce documentary-style stories, promotional videos, and interview-based videos for nonprofits and community organizations across Spokane and the Pacific Northwest.' },
       { q: 'Can you work with our strategist or agency?', a: 'Yes. We regularly collaborate with strategists and other creative partners.' },
     ],
     related: ['corporate-video-production', 'live-events', 'interview-testimonial-video', 'social-media-video'],
@@ -796,7 +796,7 @@ export const services: Service[] = [
         h2: 'Why add aerial footage',
         paras: [
           'Aerial shots open a story, establish a location, and make a business or property feel as big as it really is. A few well-planned aerial clips can lift an ordinary video into something that feels cinematic.',
-          'The Inland Northwest has landscape worth showing off, from the Spokane River and downtown skyline to farmland, lakes, and mountains.',
+          'The Pacific Northwest has landscape worth showing off, from the Spokane River and downtown skyline to farmland, lakes, and mountains.',
         ],
       },
       {
@@ -824,7 +824,7 @@ export const services: Service[] = [
       { q: 'What can aerial video be used for?', a: 'Brand and company videos, property marketing, construction progress, events, nonprofit stories, tourism, commercials, and documentaries.' },
       { q: 'Can you combine drone footage with other video?', a: 'Yes. Aerial clips are most effective as part of a larger production, and we plan them that way.' },
       { q: 'Do you deliver photos as well as video?', a: 'Yes. We can deliver aerial stills as well as video.' },
-      { q: 'Where do you fly?', a: "Spokane and the Inland Northwest." },
+      { q: 'Where do you fly?', a: "Spokane and the Pacific Northwest." },
     ],
     related: ['corporate-video-production', 'social-media-video', 'tv-commercial-production', 'nonprofit-fundraising-video'],
   },
@@ -935,7 +935,7 @@ export const services: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Spokane, Spokane Valley, and the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1003,7 +1003,7 @@ export const audiences: Service[] = [
       {
         h2: 'Local, and staying that way',
         paras: [
-          'Serving Spokane and the Inland Northwest. Look at the [portfolio](/work), read the [about page](/about), or see the full list of [services](/services). If you are a new company, our [startup video](/for/startups) page may fit you better, and if you run a mission-driven organization, see [video for nonprofits](/for/nonprofits).',
+          'Serving Spokane and the Pacific Northwest. Look at the [portfolio](/work), read the [about page](/about), or see the full list of [services](/services). If you are a new company, our [startup video](/for/startups) page may fit you better, and if you run a mission-driven organization, see [video for nonprofits](/for/nonprofits).',
         ],
       },
     ],
@@ -1081,7 +1081,7 @@ export const audiences: Service[] = [
     h1: 'Video production for nonprofits in Spokane',
     metaTitle: 'Video Production for Nonprofits in Spokane',
     description: 'Video for Spokane nonprofits: donor stories, program videos, volunteer recruitment and events. Award-winning work planned around your budget.',
-    lead: "Nonprofits do more with less, and video should too. We help mission-driven organizations in Spokane and the Inland Northwest tell their stories honestly, reach donors and volunteers, and make the most of every dollar spent on production.",
+    lead: "Nonprofits do more with less, and video should too. We help mission-driven organizations in Spokane and the Pacific Northwest tell their stories honestly, reach donors and volunteers, and make the most of every dollar spent on production.",
     cta: 'Talk about your mission',
     sections: [
       {
@@ -1136,7 +1136,7 @@ export const audiences: Service[] = [
     h1: 'Corporate video production for companies and agencies in Spokane',
     metaTitle: 'Corporate Video for Companies in Spokane',
     description: 'Corporate video for Spokane companies, agencies and government contractors: brand films, training, executive messages and live events.',
-    lead: "Corporate teams need a production partner who is easy to work with, communicates clearly, and delivers on time. 12 Acre Films has produced video for federal agencies, state departments, universities, and growing companies across the Inland Northwest.",
+    lead: "Corporate teams need a production partner who is easy to work with, communicates clearly, and delivers on time. 12 Acre Films has produced video for federal agencies, state departments, universities, and growing companies across the Pacific Northwest.",
     cta: 'Talk about your project',
     sections: [
       {
@@ -1247,7 +1247,7 @@ export const formats: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Spokane, Spokane Valley, and the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1348,7 +1348,7 @@ export const formats: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Spokane, Spokane Valley, and the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1438,7 +1438,7 @@ export const formats: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Spokane, Spokane Valley, and the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Spokane, Spokane Valley, and the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1515,7 +1515,7 @@ export const formats: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Our operating area is the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1592,7 +1592,7 @@ export const formats: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Our operating area is the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1669,7 +1669,7 @@ export const formats: Service[] = [
       },
       {
         "q": "What area do you serve?",
-        "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+        "a": "Our operating area is the Pacific Northwest. Ask about drop-off and other options for your location."
       }
     ],
     "related": [
@@ -1759,7 +1759,7 @@ export const formats: Service[] = [
     },
     {
       "q": "What area do you serve?",
-      "a": "Our operating area is the Inland Northwest. Ask about drop-off and other options for your location."
+      "a": "Our operating area is the Pacific Northwest. Ask about drop-off and other options for your location."
     }
   ],
   "related": [

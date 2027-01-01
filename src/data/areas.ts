@@ -50,7 +50,7 @@ export const areas: Area[] = [
   },
   {
     slug: 'spokane-valley', name: 'Spokane Valley', state: 'WA', county: 'Spokane County', pop: 'about 105,000', drive: 'about 20 minutes', region: 'Spokane area',
-    intro: "Spokane Valley is the east side of the Spokane metro and one of the busiest business corridors in the Inland Northwest.",
+    intro: "Spokane Valley is the east side of the Spokane metro and one of the busiest business corridors in the region.",
     sectors: ['manufacturing and aerospace suppliers', 'retail and auto', 'healthcare', 'construction and trades', 'local government'],
     places: ['CenterPlace Regional Event Center', 'Mirabeau Point Park', 'Spokane Valley Mall and the Sprague corridor', 'Valley hospital and clinic campuses', 'Spokane County Interstate Fairgrounds'],
     events: ['Spokane County Interstate Fair', 'Valley community festivals and parades'],
