@@ -217,14 +217,14 @@ export const services: Service[] = [
   },
   {
     slug: 'teleprompter-operator',
-    name: 'Teleprompter Operator',
-    short: 'A skilled teleprompter operator with 17" mirror and presidential prompters for speeches, interviews and shoots.',
-    eyebrow: 'Teleprompter operator · Presidential prompters · Speeches · Video shoots',
-    h1: 'Teleprompter operator in Spokane',
-    metaTitle: 'Teleprompter Operator in Spokane, WA',
-    description: 'Teleprompter operator in Spokane, WA with a 17-inch two-way mirror prompter and presidential prompter experience, for corporate video, speeches and live events.',
-    lead: "A teleprompter is only as good as the person running it. A skilled operator follows your speaker at their pace, makes script changes on the fly, and keeps the shoot moving, so your talent can sound natural and confident. I bring a 17-inch two-way mirror prompter, and I have operated presidential prompters for speeches and events.",
-    cta: 'Book a teleprompter operator',
+    name: 'Teleprompter Operator & Rentals',
+    short: 'Teleprompter operator and prompter rentals for speeches, interviews and video shoots.',
+    eyebrow: 'Prompter operator · Teleprompter rental · Presidential prompters',
+    h1: 'Teleprompter operator & rentals in Spokane',
+    metaTitle: 'Teleprompter Operator & Rentals in Spokane, WA',
+    description: 'Teleprompter operator and teleprompter rentals in Spokane, WA. Book a prompter operator for a speech, shoot or live event, or rent a 17-inch camera prompter.',
+    lead: "Hire a prompter operator, rent the teleprompter, or book both together. A skilled operator follows your speaker at their pace, makes script changes on the fly, and keeps the shoot moving, so your talent can sound natural and confident. I bring a 17-inch two-way mirror prompter, and I have operated presidential prompters for speeches and events.",
+    cta: 'Ask about an operator or rental',
     images: [
       {
         src: '/img/sq/img-2540-e80c7ff6.webp',
@@ -259,6 +259,17 @@ export const services: Service[] = [
           "17-inch two-way mirror (beam-splitter) teleprompter: mounts in front of the camera lens so the speaker reads the script while looking straight into the camera. Ideal for interviews, executive messages, commercials, and scripted video.",
           "Presidential prompters: experience operating presidential-style prompters, the pair of angled glass panels on stands used for speeches, keynotes, and conferences. The speaker reads from the glass while the audience sees only a clear panel. Ask about availability for your event.",
           "Prompting software with adjustable text size, speed, mirroring, and on-the-spot script editing",
+        ],
+      },
+      {
+        h2: 'Teleprompter rentals',
+        paras: [
+          'Already have someone to run the script? You can rent the prompter on its own. If you would rather keep your crew focused on the shoot, add a prompter operator to the rental.',
+        ],
+        bullets: [
+          '17-inch two-way mirror teleprompter: our own camera-mounted prompter, for interviews, executive messages, and scripted video',
+          'Presidential prompters: available on request for speeches and conferences, so send us the date early',
+          'Cameras, lighting, and audio to go with it, from our [gear rental](/gear-rental) page',
         ],
       },
       {
@@ -309,13 +320,14 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: 'What does a teleprompter operator do?', a: 'A teleprompter operator runs the prompter during a shoot or event: loading the script, controlling the scroll speed to match the speaker, and making script changes as needed so the speaker can look into the lens naturally.' },
+      { q: 'Can I rent a teleprompter without an operator?', a: 'Yes. You can rent our 17-inch two-way mirror teleprompter on its own, or add an operator to run it. Send us your dates and the camera you are using, and we will confirm availability and a price.' },
       { q: 'What teleprompter equipment do you have?', a: 'I own a 17-inch two-way mirror (beam-splitter) teleprompter, and I have experience operating presidential prompters. Tell me about your shoot or event and I will confirm what we will bring.' },
       { q: 'What is a presidential teleprompter?', a: 'A presidential prompter is a pair of angled glass panels on stands, placed beside a podium or stage. The speaker reads the script off the glass while looking out at the audience, and the audience sees only clear glass. They are common at speeches, conferences, and political events.' },
       { q: 'What is a two-way mirror teleprompter?', a: 'A two-way mirror, or beam-splitter, teleprompter mounts in front of a camera lens. A monitor reflects the script off angled glass, so the speaker reads while looking straight into the lens. The camera sees through the glass, and the viewer sees a speaker making direct eye contact.' },
       { q: 'What other kinds of teleprompters are there?', a: 'Besides beam-splitter and presidential prompters, there are tablet and phone prompters, studio monitor prompters, in-line and talent-facing prompters, and voice-following or remote-controlled systems.' },
       { q: 'Can you operate for live events and live streams?', a: 'Yes. Keynotes, speeches, and presentations during live events can use a teleprompter and operator.' },
       { q: 'Can you work with a crew we already have?', a: 'Yes. We can join your crew as an operator, or provide the full production.' },
-      { q: 'Where do you provide teleprompter operators?', a: "Spokane and throughout the Inland Northwest." },
+      { q: 'Where do you provide teleprompter operators?', a: "Spokane and throughout the Pacific Northwest." },
     ],
     related: ['corporate-video-production', 'live-events', 'tv-commercial-production', 'gear-rental'],
   },
